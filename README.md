@@ -1,6 +1,6 @@
 # Pokémon FireRed Maker (`pokemonfireredmaker`)
 
-> **Baseado em / Based on [`pret/pokefirered`](https://github.com/pret/pokefirered)**  
+> **Fork de / Fork of [`pret/pokefirered`](https://github.com/pret/pokefirered)**  
 > Camada de abstração completa, pipeline JSON/Markdown e ferramentas de assets do Pokémon Essentials para criar hack ROMs de **Pokémon FireRed (GBA)** sem precisar editar código C ou Assembly diretamente.  
 > *Complete abstraction layer, JSON/Markdown data pipeline, and Pokémon Essentials asset tools for building **Pokémon FireRed (GBA)** ROM hacks without directly editing C or Assembly.*
 
@@ -12,7 +12,9 @@
 
 ### 1. Visão Geral e Destaques
 
-O **Pokémon FireRed Maker** transforma a decompilação oficial [`pret/pokefirered`](https://github.com/pret/pokefirered) em um ambiente de criação acessível tanto para humanos quanto para assistentes de IA:
+O **Pokémon FireRed Maker** transforma a decompilação oficial [`pret/pokefirered`](https://github.com/pret/pokefirered) em um ambiente de criação acessível tanto para humanos quanto para assistentes de IA.
+
+> **💡 Como usar com IA na web:** O objetivo principal deste projeto é que qualquer pessoa consiga editar o jogo usando uma **IA web** (como ChatGPT, Claude ou Gemini). Para começar, basta enviar este **`README.md`** e o **`AGENTS.md`** para a IA — ela terá todo o contexto necessário para orientar você passo a passo.
 
 - **Camada de Abstração Completa (`abstracao/`):** edite Pokémon, golpes, itens, tipos, encontros selvagens, treinadores, sprites, mapas, diálogos e áudios em arquivos estruturados, sem mexer em C na maioria das tarefas.
 - **Espelhamento Total de Assets (estilo Pokémon Essentials):** todas as **66 categorias gráficas** (`2.600+` PNGs), mapas, scripts de eventos e sons do FireRed já estão espelhados em `abstracao/graphics/`, `abstracao/data/` e `abstracao/sound/`.
@@ -56,7 +58,7 @@ python3 -m pip install pillow
 O compilador C para ARM/Thumb do Game Boy Advance (`agbcc`) deve ser compilado e instalado em `projeto-c/`:
 
 ```bash
-git clone https://github.com/pret/agbcc.git
+git clone [https://github.com/pret/agbcc.git](https://github.com/pret/agbcc.git)
 cd agbcc
 ./build.sh
 ./install.sh /caminho/para/pokemonfireredmaker/projeto-c
@@ -166,7 +168,9 @@ Esse mesmo princípio guia a evolução atual do mercado de tecnologia. Grande p
 
 ### 1. Overview & Highlights
 
-**Pokémon FireRed Maker** turns the official [`pret/pokefirered`](https://github.com/pret/pokefirered) decompilation into an accessible creation framework for both human developers and AI assistants:
+**Pokémon FireRed Maker** turns the official [`pret/pokefirered`](https://github.com/pret/pokefirered) decompilation into an accessible creation framework for both human developers and AI assistants.
+
+> **💡 Using it with a web AI:** The main goal of this project is to let anyone edit the game using a **web AI** (such as ChatGPT, Claude, or Gemini). To get started, simply send this **`README.md`** and **`AGENTS.md`** to the AI — it will have all the context needed to guide you step by step.
 
 - **Full Abstraction Layer (`abstracao/`):** edit Pokémon species, moves, items, types, wild encounters, trainers, sprites, maps, dialogues, and audio in clean structured files without touching C code for most tasks.
 - **Complete Asset Mirroring (Pokémon Essentials style):** all **66 graphics categories** (`2,600+` PNGs), maps, event scripts, and sound assets from FireRed are mirrored in `abstracao/graphics/`, `abstracao/data/`, and `abstracao/sound/`.
@@ -210,7 +214,7 @@ python3 -m pip install pillow
 The GBA ARM/Thumb C compiler (`agbcc`) must be built and installed into `projeto-c/`:
 
 ```bash
-git clone https://github.com/pret/agbcc.git
+git clone [https://github.com/pret/agbcc.git](https://github.com/pret/agbcc.git)
 cd agbcc
 ./build.sh
 ./install.sh /path/to/pokemonfireredmaker/projeto-c
@@ -301,7 +305,7 @@ This repository follows the **exact same licensing and legal posture as [`pret/p
 
 - **No open-source `LICENSE` file over decompiled game code/assets:** just like `pret/pokefirered`, this fork intentionally does not apply an open-source license over decompiled game code or original game assets.
 - **No compiled ROMs distributed:** compiled `.gba` binaries are excluded via `.gitignore` and are never published in this repository. Users must build their own ROM locally from source.
-- **Intellectual property:** *Pokémon*, *Pokémon FireRed*, and all related names, characters, artwork, music, and trademarks belong exclusively to **Nintendo, Game Freak, Creatures Inc., and The Pokémon Company**.
+- **Intellectual property:** *Pokémon*, *Pokémon FireRed*, and all related names, characters, artwork, music, and trademarks belong exclusively to **Nintendo, Game Freak, Creatures Inc. and The Pokémon Company**.
 - **Educational purpose:** unofficial, non-commercial software engineering project with no affiliation with or endorsement by the rights holders.
 
 ---

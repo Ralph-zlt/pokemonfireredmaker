@@ -1,0 +1,257 @@
+{
+  "types": [
+    {
+      "id": 255,
+      "name": "NONE",
+      "file": "none.png"
+    },
+    {
+      "id": 0,
+      "name": "NORMAL",
+      "file": "normal.png"
+    },
+    {
+      "id": 1,
+      "name": "FIGHTING",
+      "file": "fighting.png"
+    },
+    {
+      "id": 2,
+      "name": "FLYING",
+      "file": "flying.png"
+    },
+    {
+      "id": 3,
+      "name": "POISON",
+      "file": "poison.png"
+    },
+    {
+      "id": 4,
+      "name": "GROUND",
+      "file": "ground.png"
+    },
+    {
+      "id": 5,
+      "name": "ROCK",
+      "file": "rock.png"
+    },
+    {
+      "id": 6,
+      "name": "BUG",
+      "file": "bug.png"
+    },
+    {
+      "id": 7,
+      "name": "GHOST",
+      "file": "ghost.png"
+    },
+    {
+      "id": 8,
+      "name": "STEEL",
+      "file": "steel.png"
+    },
+    {
+      "id": 9,
+      "name": "MYSTERY",
+      "file": "mystery.png"
+    },
+    {
+      "id": 10,
+      "name": "FIRE",
+      "file": "fire.png"
+    },
+    {
+      "id": 11,
+      "name": "WATER",
+      "file": "water.png"
+    },
+    {
+      "id": 12,
+      "name": "GRASS",
+      "file": "grass.png"
+    },
+    {
+      "id": 13,
+      "name": "ELECTRIC",
+      "file": "electric.png"
+    },
+    {
+      "id": 14,
+      "name": "PSYCHIC",
+      "file": "psychic.png"
+    },
+    {
+      "id": 15,
+      "name": "ICE",
+      "file": "ice.png"
+    },
+    {
+      "id": 16,
+      "name": "DRAGON",
+      "file": "dragon.png"
+    },
+    {
+      "id": 17,
+      "name": "DARK",
+      "file": "dark.png"
+    }
+  ],
+  "effectiveness": {
+    "NONE": {},
+    "NORMAL": {
+      "FIGHTING": 2.0,
+      "GHOST": 0.0
+    },
+    "FIGHTING": {
+      "FLYING": 2.0,
+      "PSYCHIC": 2.0,
+      "BUG": 0.5,
+      "ROCK": 0.5,
+      "DARK": 0.5
+    },
+    "FLYING": {
+      "ELECTRIC": 2.0,
+      "GRASS": 0.5,
+      "ICE": 2.0,
+      "FIGHTING": 0.5,
+      "GROUND": 0.0,
+      "BUG": 0.5,
+      "ROCK": 2.0
+    },
+    "POISON": {
+      "GRASS": 0.5,
+      "FIGHTING": 0.5,
+      "POISON": 0.5,
+      "GROUND": 2.0,
+      "PSYCHIC": 2.0,
+      "BUG": 0.5
+    },
+    "GROUND": {
+      "WATER": 2.0,
+      "ELECTRIC": 0.0,
+      "GRASS": 2.0,
+      "ICE": 2.0,
+      "POISON": 0.5,
+      "ROCK": 0.5
+    },
+    "ROCK": {
+      "NORMAL": 0.5,
+      "FIRE": 0.5,
+      "WATER": 2.0,
+      "GRASS": 2.0,
+      "FIGHTING": 2.0,
+      "POISON": 0.5,
+      "GROUND": 2.0,
+      "FLYING": 0.5,
+      "STEEL": 2.0
+    },
+    "BUG": {
+      "FIRE": 2.0,
+      "GRASS": 0.5,
+      "FIGHTING": 0.5,
+      "GROUND": 0.5,
+      "FLYING": 2.0,
+      "ROCK": 2.0
+    },
+    "GHOST": {
+      "POISON": 0.5,
+      "BUG": 0.5,
+      "GHOST": 2.0,
+      "DARK": 2.0
+    },
+    "STEEL": {
+      "NORMAL": 0.5,
+      "FIRE": 2.0,
+      "GRASS": 0.5,
+      "ICE": 0.5,
+      "FIGHTING": 2.0,
+      "POISON": 0.0,
+      "GROUND": 2.0,
+      "FLYING": 0.5,
+      "PSYCHIC": 0.5,
+      "BUG": 0.5,
+      "ROCK": 0.5,
+      "GHOST": 0.5,
+      "DRAGON": 0.5,
+      "DARK": 0.5,
+      "STEEL": 0.5
+    },
+    "MYSTERY": {},
+    "FIRE": {
+      "FIRE": 0.5,
+      "WATER": 2.0,
+      "GRASS": 0.5,
+      "ICE": 0.5,
+      "GROUND": 2.0,
+      "BUG": 0.5,
+      "ROCK": 2.0,
+      "STEEL": 0.5
+    },
+    "WATER": {
+      "FIRE": 0.5,
+      "WATER": 0.5,
+      "ELECTRIC": 2.0,
+      "GRASS": 2.0,
+      "ICE": 0.5,
+      "STEEL": 0.5
+    },
+    "GRASS": {
+      "FIRE": 2.0,
+      "WATER": 0.5,
+      "ELECTRIC": 0.5,
+      "GRASS": 0.5,
+      "ICE": 2.0,
+      "POISON": 2.0,
+      "GROUND": 0.5,
+      "FLYING": 2.0,
+      "BUG": 2.0
+    },
+    "ELECTRIC": {
+      "ELECTRIC": 0.5,
+      "GROUND": 2.0,
+      "FLYING": 0.5,
+      "STEEL": 0.5
+    },
+    "PSYCHIC": {
+      "FIGHTING": 0.5,
+      "PSYCHIC": 0.5,
+      "BUG": 2.0,
+      "GHOST": 2.0,
+      "DARK": 2.0
+    },
+    "ICE": {
+      "FIRE": 2.0,
+      "ICE": 0.5,
+      "FIGHTING": 2.0,
+      "ROCK": 2.0,
+      "STEEL": 2.0
+    },
+    "DRAGON": {
+      "FIRE": 0.5,
+      "WATER": 0.5,
+      "ELECTRIC": 0.5,
+      "GRASS": 0.5,
+      "ICE": 2.0,
+      "DRAGON": 2.0
+    },
+    "DARK": {
+      "FIGHTING": 2.0,
+      "PSYCHIC": 0.0,
+      "BUG": 2.0,
+      "GHOST": 0.5,
+      "DARK": 0.5
+    }
+  },
+  "foresight": [
+    [
+      "NORMAL",
+      "GHOST",
+      "NO_EFFECT"
+    ],
+    [
+      "FIGHTING",
+      "GHOST",
+      "NO_EFFECT"
+    ]
+  ]
+}

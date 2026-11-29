@@ -1,0 +1,2713 @@
+{
+  "entries": [
+    {
+      "species": "NATIONAL_DEX_NONE",
+      "categoryName": "UNKNOWN",
+      "height": 0,
+      "weight": 0,
+      "description": "gDummyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BULBASAUR",
+      "categoryName": "SEED",
+      "height": 7,
+      "weight": 69,
+      "description": "gBulbasaurPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_IVYSAUR",
+      "categoryName": "SEED",
+      "height": 10,
+      "weight": 130,
+      "description": "gIvysaurPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_VENUSAUR",
+      "categoryName": "SEED",
+      "height": 20,
+      "weight": 1000,
+      "description": "gVenusaurPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CHARMANDER",
+      "categoryName": "LIZARD",
+      "height": 6,
+      "weight": 85,
+      "description": "gCharmanderPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CHARMELEON",
+      "categoryName": "FLAME",
+      "height": 11,
+      "weight": 190,
+      "description": "gCharmeleonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CHARIZARD",
+      "categoryName": "FLAME",
+      "height": 17,
+      "weight": 905,
+      "description": "gCharizardPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SQUIRTLE",
+      "categoryName": "TINY TURTLE",
+      "height": 5,
+      "weight": 90,
+      "description": "gSquirtlePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WARTORTLE",
+      "categoryName": "TURTLE",
+      "height": 10,
+      "weight": 225,
+      "description": "gWartortlePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BLASTOISE",
+      "categoryName": "SHELLFISH",
+      "height": 16,
+      "weight": 855,
+      "description": "gBlastoisePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CATERPIE",
+      "categoryName": "WORM",
+      "height": 3,
+      "weight": 29,
+      "description": "gCaterpiePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_METAPOD",
+      "categoryName": "COCOON",
+      "height": 7,
+      "weight": 99,
+      "description": "gMetapodPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BUTTERFREE",
+      "categoryName": "BUTTERFLY",
+      "height": 11,
+      "weight": 320,
+      "description": "gButterfreePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WEEDLE",
+      "categoryName": "HAIRY BUG",
+      "height": 3,
+      "weight": 32,
+      "description": "gWeedlePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_KAKUNA",
+      "categoryName": "COCOON",
+      "height": 6,
+      "weight": 100,
+      "description": "gKakunaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BEEDRILL",
+      "categoryName": "POISON BEE",
+      "height": 10,
+      "weight": 295,
+      "description": "gBeedrillPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PIDGEY",
+      "categoryName": "TINY BIRD",
+      "height": 3,
+      "weight": 18,
+      "description": "gPidgeyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PIDGEOTTO",
+      "categoryName": "BIRD",
+      "height": 11,
+      "weight": 300,
+      "description": "gPidgeottoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PIDGEOT",
+      "categoryName": "BIRD",
+      "height": 15,
+      "weight": 395,
+      "description": "gPidgeotPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_RATTATA",
+      "categoryName": "MOUSE",
+      "height": 3,
+      "weight": 35,
+      "description": "gRattataPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_RATICATE",
+      "categoryName": "MOUSE",
+      "height": 7,
+      "weight": 185,
+      "description": "gRaticatePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SPEAROW",
+      "categoryName": "TINY BIRD",
+      "height": 3,
+      "weight": 20,
+      "description": "gSpearowPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_FEAROW",
+      "categoryName": "BEAK",
+      "height": 12,
+      "weight": 380,
+      "description": "gFearowPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_EKANS",
+      "categoryName": "SNAKE",
+      "height": 20,
+      "weight": 69,
+      "description": "gEkansPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ARBOK",
+      "categoryName": "COBRA",
+      "height": 35,
+      "weight": 650,
+      "description": "gArbokPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PIKACHU",
+      "categoryName": "MOUSE",
+      "height": 4,
+      "weight": 60,
+      "description": "gPikachuPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_RAICHU",
+      "categoryName": "MOUSE",
+      "height": 8,
+      "weight": 300,
+      "description": "gRaichuPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SANDSHREW",
+      "categoryName": "MOUSE",
+      "height": 6,
+      "weight": 120,
+      "description": "gSandshrewPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SANDSLASH",
+      "categoryName": "MOUSE",
+      "height": 10,
+      "weight": 295,
+      "description": "gSandslashPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NIDORAN_F",
+      "categoryName": "POISON PIN",
+      "height": 4,
+      "weight": 70,
+      "description": "gNidoranFPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NIDORINA",
+      "categoryName": "POISON PIN",
+      "height": 8,
+      "weight": 200,
+      "description": "gNidorinaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NIDOQUEEN",
+      "categoryName": "DRILL",
+      "height": 13,
+      "weight": 600,
+      "description": "gNidoqueenPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NIDORAN_M",
+      "categoryName": "POISON PIN",
+      "height": 5,
+      "weight": 90,
+      "description": "gNidoranMPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NIDORINO",
+      "categoryName": "POISON PIN",
+      "height": 9,
+      "weight": 195,
+      "description": "gNidorinoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NIDOKING",
+      "categoryName": "DRILL",
+      "height": 14,
+      "weight": 620,
+      "description": "gNidokingPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CLEFAIRY",
+      "categoryName": "FAIRY",
+      "height": 6,
+      "weight": 75,
+      "description": "gClefairyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CLEFABLE",
+      "categoryName": "FAIRY",
+      "height": 13,
+      "weight": 400,
+      "description": "gClefablePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_VULPIX",
+      "categoryName": "FOX",
+      "height": 6,
+      "weight": 99,
+      "description": "gVulpixPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NINETALES",
+      "categoryName": "FOX",
+      "height": 11,
+      "weight": 199,
+      "description": "gNinetalesPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_JIGGLYPUFF",
+      "categoryName": "BALLOON",
+      "height": 5,
+      "weight": 55,
+      "description": "gJigglypuffPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WIGGLYTUFF",
+      "categoryName": "BALLOON",
+      "height": 10,
+      "weight": 120,
+      "description": "gWigglytuffPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ZUBAT",
+      "categoryName": "BAT",
+      "height": 8,
+      "weight": 75,
+      "description": "gZubatPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GOLBAT",
+      "categoryName": "BAT",
+      "height": 16,
+      "weight": 550,
+      "description": "gGolbatPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ODDISH",
+      "categoryName": "WEED",
+      "height": 5,
+      "weight": 54,
+      "description": "gOddishPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GLOOM",
+      "categoryName": "WEED",
+      "height": 8,
+      "weight": 86,
+      "description": "gGloomPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_VILEPLUME",
+      "categoryName": "FLOWER",
+      "height": 12,
+      "weight": 186,
+      "description": "gVileplumePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PARAS",
+      "categoryName": "MUSHROOM",
+      "height": 3,
+      "weight": 54,
+      "description": "gParasPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PARASECT",
+      "categoryName": "MUSHROOM",
+      "height": 10,
+      "weight": 295,
+      "description": "gParasectPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_VENONAT",
+      "categoryName": "INSECT",
+      "height": 10,
+      "weight": 300,
+      "description": "gVenonatPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_VENOMOTH",
+      "categoryName": "POISON MOTH",
+      "height": 15,
+      "weight": 125,
+      "description": "gVenomothPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DIGLETT",
+      "categoryName": "MOLE",
+      "height": 2,
+      "weight": 8,
+      "description": "gDiglettPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DUGTRIO",
+      "categoryName": "MOLE",
+      "height": 7,
+      "weight": 333,
+      "description": "gDugtrioPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MEOWTH",
+      "categoryName": "SCRATCH CAT",
+      "height": 4,
+      "weight": 42,
+      "description": "gMeowthPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PERSIAN",
+      "categoryName": "CLASSY CAT",
+      "height": 10,
+      "weight": 320,
+      "description": "gPersianPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PSYDUCK",
+      "categoryName": "DUCK",
+      "height": 8,
+      "weight": 196,
+      "description": "gPsyduckPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GOLDUCK",
+      "categoryName": "DUCK",
+      "height": 17,
+      "weight": 766,
+      "description": "gGolduckPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MANKEY",
+      "categoryName": "PIG MONKEY",
+      "height": 5,
+      "weight": 280,
+      "description": "gMankeyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PRIMEAPE",
+      "categoryName": "PIG MONKEY",
+      "height": 10,
+      "weight": 320,
+      "description": "gPrimeapePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GROWLITHE",
+      "categoryName": "PUPPY",
+      "height": 7,
+      "weight": 190,
+      "description": "gGrowlithePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ARCANINE",
+      "categoryName": "LEGENDARY",
+      "height": 19,
+      "weight": 1550,
+      "description": "gArcaninePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_POLIWAG",
+      "categoryName": "TADPOLE",
+      "height": 6,
+      "weight": 124,
+      "description": "gPoliwagPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_POLIWHIRL",
+      "categoryName": "TADPOLE",
+      "height": 10,
+      "weight": 200,
+      "description": "gPoliwhirlPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_POLIWRATH",
+      "categoryName": "TADPOLE",
+      "height": 13,
+      "weight": 540,
+      "description": "gPoliwrathPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ABRA",
+      "categoryName": "PSI",
+      "height": 9,
+      "weight": 195,
+      "description": "gAbraPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_KADABRA",
+      "categoryName": "PSI",
+      "height": 13,
+      "weight": 565,
+      "description": "gKadabraPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ALAKAZAM",
+      "categoryName": "PSI",
+      "height": 15,
+      "weight": 480,
+      "description": "gAlakazamPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MACHOP",
+      "categoryName": "SUPERPOWER",
+      "height": 8,
+      "weight": 195,
+      "description": "gMachopPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MACHOKE",
+      "categoryName": "SUPERPOWER",
+      "height": 15,
+      "weight": 705,
+      "description": "gMachokePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MACHAMP",
+      "categoryName": "SUPERPOWER",
+      "height": 16,
+      "weight": 1300,
+      "description": "gMachampPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BELLSPROUT",
+      "categoryName": "FLOWER",
+      "height": 7,
+      "weight": 40,
+      "description": "gBellsproutPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WEEPINBELL",
+      "categoryName": "FLYCATCHER",
+      "height": 10,
+      "weight": 64,
+      "description": "gWeepinbellPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_VICTREEBEL",
+      "categoryName": "FLYCATCHER",
+      "height": 17,
+      "weight": 155,
+      "description": "gVictreebelPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TENTACOOL",
+      "categoryName": "JELLYFISH",
+      "height": 9,
+      "weight": 455,
+      "description": "gTentacoolPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TENTACRUEL",
+      "categoryName": "JELLYFISH",
+      "height": 16,
+      "weight": 550,
+      "description": "gTentacruelPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GEODUDE",
+      "categoryName": "ROCK",
+      "height": 4,
+      "weight": 200,
+      "description": "gGeodudePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GRAVELER",
+      "categoryName": "ROCK",
+      "height": 10,
+      "weight": 1050,
+      "description": "gGravelerPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GOLEM",
+      "categoryName": "MEGATON",
+      "height": 14,
+      "weight": 3000,
+      "description": "gGolemPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PONYTA",
+      "categoryName": "FIRE HORSE",
+      "height": 10,
+      "weight": 300,
+      "description": "gPonytaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_RAPIDASH",
+      "categoryName": "FIRE HORSE",
+      "height": 17,
+      "weight": 950,
+      "description": "gRapidashPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SLOWPOKE",
+      "categoryName": "DOPEY",
+      "height": 12,
+      "weight": 360,
+      "description": "gSlowpokePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SLOWBRO",
+      "categoryName": "HERMIT CRAB",
+      "height": 16,
+      "weight": 785,
+      "description": "gSlowbroPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MAGNEMITE",
+      "categoryName": "MAGNET",
+      "height": 3,
+      "weight": 60,
+      "description": "gMagnemitePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MAGNETON",
+      "categoryName": "MAGNET",
+      "height": 10,
+      "weight": 600,
+      "description": "gMagnetonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_FARFETCHD",
+      "categoryName": "WILD DUCK",
+      "height": 8,
+      "weight": 150,
+      "description": "gFarfetchdPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DODUO",
+      "categoryName": "TWIN BIRD",
+      "height": 14,
+      "weight": 392,
+      "description": "gDoduoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DODRIO",
+      "categoryName": "TRIPLE BIRD",
+      "height": 18,
+      "weight": 852,
+      "description": "gDodrioPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SEEL",
+      "categoryName": "SEA LION",
+      "height": 11,
+      "weight": 900,
+      "description": "gSeelPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DEWGONG",
+      "categoryName": "SEA LION",
+      "height": 17,
+      "weight": 1200,
+      "description": "gDewgongPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GRIMER",
+      "categoryName": "SLUDGE",
+      "height": 9,
+      "weight": 300,
+      "description": "gGrimerPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MUK",
+      "categoryName": "SLUDGE",
+      "height": 12,
+      "weight": 300,
+      "description": "gMukPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SHELLDER",
+      "categoryName": "BIVALVE",
+      "height": 3,
+      "weight": 40,
+      "description": "gShellderPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CLOYSTER",
+      "categoryName": "BIVALVE",
+      "height": 15,
+      "weight": 1325,
+      "description": "gCloysterPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GASTLY",
+      "categoryName": "GAS",
+      "height": 13,
+      "weight": 1,
+      "description": "gGastlyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HAUNTER",
+      "categoryName": "GAS",
+      "height": 16,
+      "weight": 1,
+      "description": "gHaunterPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GENGAR",
+      "categoryName": "SHADOW",
+      "height": 15,
+      "weight": 405,
+      "description": "gGengarPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ONIX",
+      "categoryName": "ROCK SNAKE",
+      "height": 88,
+      "weight": 2100,
+      "description": "gOnixPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DROWZEE",
+      "categoryName": "HYPNOSIS",
+      "height": 10,
+      "weight": 324,
+      "description": "gDrowzeePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HYPNO",
+      "categoryName": "HYPNOSIS",
+      "height": 16,
+      "weight": 756,
+      "description": "gHypnoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_KRABBY",
+      "categoryName": "RIVER CRAB",
+      "height": 4,
+      "weight": 65,
+      "description": "gKrabbyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_KINGLER",
+      "categoryName": "PINCER",
+      "height": 13,
+      "weight": 600,
+      "description": "gKinglerPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_VOLTORB",
+      "categoryName": "BALL",
+      "height": 5,
+      "weight": 104,
+      "description": "gVoltorbPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ELECTRODE",
+      "categoryName": "BALL",
+      "height": 12,
+      "weight": 666,
+      "description": "gElectrodePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_EXEGGCUTE",
+      "categoryName": "EGG",
+      "height": 4,
+      "weight": 25,
+      "description": "gExeggcutePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_EXEGGUTOR",
+      "categoryName": "COCONUT",
+      "height": 20,
+      "weight": 1200,
+      "description": "gExeggutorPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CUBONE",
+      "categoryName": "LONELY",
+      "height": 4,
+      "weight": 65,
+      "description": "gCubonePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MAROWAK",
+      "categoryName": "BONE KEEPER",
+      "height": 10,
+      "weight": 450,
+      "description": "gMarowakPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HITMONLEE",
+      "categoryName": "KICKING",
+      "height": 15,
+      "weight": 498,
+      "description": "gHitmonleePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HITMONCHAN",
+      "categoryName": "PUNCHING",
+      "height": 14,
+      "weight": 502,
+      "description": "gHitmonchanPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LICKITUNG",
+      "categoryName": "LICKING",
+      "height": 12,
+      "weight": 655,
+      "description": "gLickitungPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_KOFFING",
+      "categoryName": "POISON GAS",
+      "height": 6,
+      "weight": 10,
+      "description": "gKoffingPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WEEZING",
+      "categoryName": "POISON GAS",
+      "height": 12,
+      "weight": 95,
+      "description": "gWeezingPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_RHYHORN",
+      "categoryName": "SPIKES",
+      "height": 10,
+      "weight": 1150,
+      "description": "gRhyhornPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_RHYDON",
+      "categoryName": "DRILL",
+      "height": 19,
+      "weight": 1200,
+      "description": "gRhydonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CHANSEY",
+      "categoryName": "EGG",
+      "height": 11,
+      "weight": 346,
+      "description": "gChanseyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TANGELA",
+      "categoryName": "VINE",
+      "height": 10,
+      "weight": 350,
+      "description": "gTangelaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_KANGASKHAN",
+      "categoryName": "PARENT",
+      "height": 22,
+      "weight": 800,
+      "description": "gKangaskhanPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HORSEA",
+      "categoryName": "DRAGON",
+      "height": 4,
+      "weight": 80,
+      "description": "gHorseaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SEADRA",
+      "categoryName": "DRAGON",
+      "height": 12,
+      "weight": 250,
+      "description": "gSeadraPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GOLDEEN",
+      "categoryName": "GOLDFISH",
+      "height": 6,
+      "weight": 150,
+      "description": "gGoldeenPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SEAKING",
+      "categoryName": "GOLDFISH",
+      "height": 13,
+      "weight": 390,
+      "description": "gSeakingPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_STARYU",
+      "categoryName": "STAR SHAPE",
+      "height": 8,
+      "weight": 345,
+      "description": "gStaryuPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_STARMIE",
+      "categoryName": "MYSTERIOUS",
+      "height": 11,
+      "weight": 800,
+      "description": "gStarmiePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MR_MIME",
+      "categoryName": "BARRIER",
+      "height": 13,
+      "weight": 545,
+      "description": "gMrmimePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SCYTHER",
+      "categoryName": "MANTIS",
+      "height": 15,
+      "weight": 560,
+      "description": "gScytherPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_JYNX",
+      "categoryName": "HUMAN SHAPE",
+      "height": 14,
+      "weight": 406,
+      "description": "gJynxPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ELECTABUZZ",
+      "categoryName": "ELECTRIC",
+      "height": 11,
+      "weight": 300,
+      "description": "gElectabuzzPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MAGMAR",
+      "categoryName": "SPITFIRE",
+      "height": 13,
+      "weight": 445,
+      "description": "gMagmarPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PINSIR",
+      "categoryName": "STAG BEETLE",
+      "height": 15,
+      "weight": 550,
+      "description": "gPinsirPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TAUROS",
+      "categoryName": "WILD BULL",
+      "height": 14,
+      "weight": 884,
+      "description": "gTaurosPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MAGIKARP",
+      "categoryName": "FISH",
+      "height": 9,
+      "weight": 100,
+      "description": "gMagikarpPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GYARADOS",
+      "categoryName": "ATROCIOUS",
+      "height": 65,
+      "weight": 2350,
+      "description": "gGyaradosPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LAPRAS",
+      "categoryName": "TRANSPORT",
+      "height": 25,
+      "weight": 2200,
+      "description": "gLaprasPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DITTO",
+      "categoryName": "TRANSFORM",
+      "height": 3,
+      "weight": 40,
+      "description": "gDittoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_EEVEE",
+      "categoryName": "EVOLUTION",
+      "height": 3,
+      "weight": 65,
+      "description": "gEeveePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_VAPOREON",
+      "categoryName": "BUBBLE JET",
+      "height": 10,
+      "weight": 290,
+      "description": "gVaporeonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_JOLTEON",
+      "categoryName": "LIGHTNING",
+      "height": 8,
+      "weight": 245,
+      "description": "gJolteonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_FLAREON",
+      "categoryName": "FLAME",
+      "height": 9,
+      "weight": 250,
+      "description": "gFlareonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PORYGON",
+      "categoryName": "VIRTUAL",
+      "height": 8,
+      "weight": 365,
+      "description": "gPorygonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_OMANYTE",
+      "categoryName": "SPIRAL",
+      "height": 4,
+      "weight": 75,
+      "description": "gOmanytePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_OMASTAR",
+      "categoryName": "SPIRAL",
+      "height": 10,
+      "weight": 350,
+      "description": "gOmastarPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_KABUTO",
+      "categoryName": "SHELLFISH",
+      "height": 5,
+      "weight": 115,
+      "description": "gKabutoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_KABUTOPS",
+      "categoryName": "SHELLFISH",
+      "height": 13,
+      "weight": 405,
+      "description": "gKabutopsPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_AERODACTYL",
+      "categoryName": "FOSSIL",
+      "height": 18,
+      "weight": 590,
+      "description": "gAerodactylPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SNORLAX",
+      "categoryName": "SLEEPING",
+      "height": 21,
+      "weight": 4600,
+      "description": "gSnorlaxPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ARTICUNO",
+      "categoryName": "FREEZE",
+      "height": 17,
+      "weight": 554,
+      "description": "gArticunoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ZAPDOS",
+      "categoryName": "ELECTRIC",
+      "height": 16,
+      "weight": 526,
+      "description": "gZapdosPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MOLTRES",
+      "categoryName": "FLAME",
+      "height": 20,
+      "weight": 600,
+      "description": "gMoltresPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DRATINI",
+      "categoryName": "DRAGON",
+      "height": 18,
+      "weight": 33,
+      "description": "gDratiniPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DRAGONAIR",
+      "categoryName": "DRAGON",
+      "height": 40,
+      "weight": 165,
+      "description": "gDragonairPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DRAGONITE",
+      "categoryName": "DRAGON",
+      "height": 22,
+      "weight": 2100,
+      "description": "gDragonitePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MEWTWO",
+      "categoryName": "GENETIC",
+      "height": 20,
+      "weight": 1220,
+      "description": "gMewtwoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MEW",
+      "categoryName": "NEW SPECIES",
+      "height": 4,
+      "weight": 40,
+      "description": "gMewPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CHIKORITA",
+      "categoryName": "LEAF",
+      "height": 9,
+      "weight": 64,
+      "description": "gChikoritaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BAYLEEF",
+      "categoryName": "LEAF",
+      "height": 12,
+      "weight": 158,
+      "description": "gBayleefPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MEGANIUM",
+      "categoryName": "HERB",
+      "height": 18,
+      "weight": 1005,
+      "description": "gMeganiumPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CYNDAQUIL",
+      "categoryName": "FIRE MOUSE",
+      "height": 5,
+      "weight": 79,
+      "description": "gCyndaquilPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_QUILAVA",
+      "categoryName": "VOLCANO",
+      "height": 9,
+      "weight": 190,
+      "description": "gQuilavaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TYPHLOSION",
+      "categoryName": "VOLCANO",
+      "height": 17,
+      "weight": 795,
+      "description": "gTyphlosionPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TOTODILE",
+      "categoryName": "BIG JAW",
+      "height": 6,
+      "weight": 95,
+      "description": "gTotodilePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CROCONAW",
+      "categoryName": "BIG JAW",
+      "height": 11,
+      "weight": 250,
+      "description": "gCroconawPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_FERALIGATR",
+      "categoryName": "BIG JAW",
+      "height": 23,
+      "weight": 888,
+      "description": "gFeraligatrPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SENTRET",
+      "categoryName": "SCOUT",
+      "height": 8,
+      "weight": 60,
+      "description": "gSentretPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_FURRET",
+      "categoryName": "LONG BODY",
+      "height": 18,
+      "weight": 325,
+      "description": "gFurretPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HOOTHOOT",
+      "categoryName": "OWL",
+      "height": 7,
+      "weight": 212,
+      "description": "gHoothootPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NOCTOWL",
+      "categoryName": "OWL",
+      "height": 16,
+      "weight": 408,
+      "description": "gNoctowlPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LEDYBA",
+      "categoryName": "FIVE STAR",
+      "height": 10,
+      "weight": 108,
+      "description": "gLedybaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LEDIAN",
+      "categoryName": "FIVE STAR",
+      "height": 14,
+      "weight": 356,
+      "description": "gLedianPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SPINARAK",
+      "categoryName": "STRING SPIT",
+      "height": 5,
+      "weight": 85,
+      "description": "gSpinarakPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ARIADOS",
+      "categoryName": "LONG LEG",
+      "height": 11,
+      "weight": 335,
+      "description": "gAriadosPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CROBAT",
+      "categoryName": "BAT",
+      "height": 18,
+      "weight": 750,
+      "description": "gCrobatPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CHINCHOU",
+      "categoryName": "ANGLER",
+      "height": 5,
+      "weight": 120,
+      "description": "gChinchouPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LANTURN",
+      "categoryName": "LIGHT",
+      "height": 12,
+      "weight": 225,
+      "description": "gLanturnPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PICHU",
+      "categoryName": "TINY MOUSE",
+      "height": 3,
+      "weight": 20,
+      "description": "gPichuPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CLEFFA",
+      "categoryName": "STAR SHAPE",
+      "height": 3,
+      "weight": 30,
+      "description": "gCleffaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_IGGLYBUFF",
+      "categoryName": "BALLOON",
+      "height": 3,
+      "weight": 10,
+      "description": "gIgglybuffPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TOGEPI",
+      "categoryName": "SPIKE BALL",
+      "height": 3,
+      "weight": 15,
+      "description": "gTogepiPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TOGETIC",
+      "categoryName": "HAPPINESS",
+      "height": 6,
+      "weight": 32,
+      "description": "gTogeticPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NATU",
+      "categoryName": "TINY BIRD",
+      "height": 2,
+      "weight": 20,
+      "description": "gNatuPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_XATU",
+      "categoryName": "MYSTIC",
+      "height": 15,
+      "weight": 150,
+      "description": "gXatuPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MAREEP",
+      "categoryName": "WOOL",
+      "height": 6,
+      "weight": 78,
+      "description": "gMareepPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_FLAAFFY",
+      "categoryName": "WOOL",
+      "height": 8,
+      "weight": 133,
+      "description": "gFlaaffyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_AMPHAROS",
+      "categoryName": "LIGHT",
+      "height": 14,
+      "weight": 615,
+      "description": "gAmpharosPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BELLOSSOM",
+      "categoryName": "FLOWER",
+      "height": 4,
+      "weight": 58,
+      "description": "gBellossomPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MARILL",
+      "categoryName": "AQUA MOUSE",
+      "height": 4,
+      "weight": 85,
+      "description": "gMarillPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_AZUMARILL",
+      "categoryName": "AQUA RABBIT",
+      "height": 8,
+      "weight": 285,
+      "description": "gAzumarillPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SUDOWOODO",
+      "categoryName": "IMITATION",
+      "height": 12,
+      "weight": 380,
+      "description": "gSudowoodoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_POLITOED",
+      "categoryName": "FROG",
+      "height": 11,
+      "weight": 339,
+      "description": "gPolitoedPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HOPPIP",
+      "categoryName": "COTTONWEED",
+      "height": 4,
+      "weight": 5,
+      "description": "gHoppipPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SKIPLOOM",
+      "categoryName": "COTTONWEED",
+      "height": 6,
+      "weight": 10,
+      "description": "gSkiploomPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_JUMPLUFF",
+      "categoryName": "COTTONWEED",
+      "height": 8,
+      "weight": 30,
+      "description": "gJumpluffPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_AIPOM",
+      "categoryName": "LONG TAIL",
+      "height": 8,
+      "weight": 115,
+      "description": "gAipomPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SUNKERN",
+      "categoryName": "SEED",
+      "height": 3,
+      "weight": 18,
+      "description": "gSunkernPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SUNFLORA",
+      "categoryName": "SUN",
+      "height": 8,
+      "weight": 85,
+      "description": "gSunfloraPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_YANMA",
+      "categoryName": "CLEAR WING",
+      "height": 12,
+      "weight": 380,
+      "description": "gYanmaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WOOPER",
+      "categoryName": "WATER FISH",
+      "height": 4,
+      "weight": 85,
+      "description": "gWooperPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_QUAGSIRE",
+      "categoryName": "WATER FISH",
+      "height": 14,
+      "weight": 750,
+      "description": "gQuagsirePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ESPEON",
+      "categoryName": "SUN",
+      "height": 9,
+      "weight": 265,
+      "description": "gEspeonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_UMBREON",
+      "categoryName": "MOONLIGHT",
+      "height": 10,
+      "weight": 270,
+      "description": "gUmbreonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MURKROW",
+      "categoryName": "DARKNESS",
+      "height": 5,
+      "weight": 21,
+      "description": "gMurkrowPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SLOWKING",
+      "categoryName": "ROYAL",
+      "height": 20,
+      "weight": 795,
+      "description": "gSlowkingPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MISDREAVUS",
+      "categoryName": "SCREECH",
+      "height": 7,
+      "weight": 10,
+      "description": "gMisdreavusPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_UNOWN",
+      "categoryName": "SYMBOL",
+      "height": 5,
+      "weight": 50,
+      "description": "gUnownPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WOBBUFFET",
+      "categoryName": "PATIENT",
+      "height": 13,
+      "weight": 285,
+      "description": "gWobbuffetPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GIRAFARIG",
+      "categoryName": "LONG NECK",
+      "height": 15,
+      "weight": 415,
+      "description": "gGirafarigPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PINECO",
+      "categoryName": "BAGWORM",
+      "height": 6,
+      "weight": 72,
+      "description": "gPinecoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_FORRETRESS",
+      "categoryName": "BAGWORM",
+      "height": 12,
+      "weight": 1258,
+      "description": "gForretressPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DUNSPARCE",
+      "categoryName": "LAND SNAKE",
+      "height": 15,
+      "weight": 140,
+      "description": "gDunsparcePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GLIGAR",
+      "categoryName": "FLYSCORPION",
+      "height": 11,
+      "weight": 648,
+      "description": "gGligarPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_STEELIX",
+      "categoryName": "IRON SNAKE",
+      "height": 92,
+      "weight": 4000,
+      "description": "gSteelixPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SNUBBULL",
+      "categoryName": "FAIRY",
+      "height": 6,
+      "weight": 78,
+      "description": "gSnubbullPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GRANBULL",
+      "categoryName": "FAIRY",
+      "height": 14,
+      "weight": 487,
+      "description": "gGranbullPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_QWILFISH",
+      "categoryName": "BALLOON",
+      "height": 5,
+      "weight": 39,
+      "description": "gQwilfishPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SCIZOR",
+      "categoryName": "PINCER",
+      "height": 18,
+      "weight": 1180,
+      "description": "gScizorPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SHUCKLE",
+      "categoryName": "MOLD",
+      "height": 6,
+      "weight": 205,
+      "description": "gShucklePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HERACROSS",
+      "categoryName": "SINGLE HORN",
+      "height": 15,
+      "weight": 540,
+      "description": "gHeracrossPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SNEASEL",
+      "categoryName": "SHARP CLAW",
+      "height": 9,
+      "weight": 280,
+      "description": "gSneaselPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TEDDIURSA",
+      "categoryName": "LITTLE BEAR",
+      "height": 6,
+      "weight": 88,
+      "description": "gTeddiursaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_URSARING",
+      "categoryName": "HIBERNATOR",
+      "height": 18,
+      "weight": 1258,
+      "description": "gUrsaringPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SLUGMA",
+      "categoryName": "LAVA",
+      "height": 7,
+      "weight": 350,
+      "description": "gSlugmaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MAGCARGO",
+      "categoryName": "LAVA",
+      "height": 8,
+      "weight": 550,
+      "description": "gMagcargoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SWINUB",
+      "categoryName": "PIG",
+      "height": 4,
+      "weight": 65,
+      "description": "gSwinubPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PILOSWINE",
+      "categoryName": "SWINE",
+      "height": 11,
+      "weight": 558,
+      "description": "gPiloswinePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CORSOLA",
+      "categoryName": "CORAL",
+      "height": 6,
+      "weight": 50,
+      "description": "gCorsolaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_REMORAID",
+      "categoryName": "JET",
+      "height": 6,
+      "weight": 120,
+      "description": "gRemoraidPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_OCTILLERY",
+      "categoryName": "JET",
+      "height": 9,
+      "weight": 285,
+      "description": "gOctilleryPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DELIBIRD",
+      "categoryName": "DELIVERY",
+      "height": 9,
+      "weight": 160,
+      "description": "gDelibirdPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MANTINE",
+      "categoryName": "KITE",
+      "height": 21,
+      "weight": 2200,
+      "description": "gMantinePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SKARMORY",
+      "categoryName": "ARMOR BIRD",
+      "height": 17,
+      "weight": 505,
+      "description": "gSkarmoryPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HOUNDOUR",
+      "categoryName": "DARK",
+      "height": 6,
+      "weight": 108,
+      "description": "gHoundourPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HOUNDOOM",
+      "categoryName": "DARK",
+      "height": 14,
+      "weight": 350,
+      "description": "gHoundoomPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_KINGDRA",
+      "categoryName": "DRAGON",
+      "height": 18,
+      "weight": 1520,
+      "description": "gKingdraPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PHANPY",
+      "categoryName": "LONG NOSE",
+      "height": 5,
+      "weight": 335,
+      "description": "gPhanpyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DONPHAN",
+      "categoryName": "ARMOR",
+      "height": 11,
+      "weight": 1200,
+      "description": "gDonphanPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PORYGON2",
+      "categoryName": "VIRTUAL",
+      "height": 6,
+      "weight": 325,
+      "description": "gPorygon2PokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_STANTLER",
+      "categoryName": "BIG HORN",
+      "height": 14,
+      "weight": 712,
+      "description": "gStantlerPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SMEARGLE",
+      "categoryName": "PAINTER",
+      "height": 12,
+      "weight": 580,
+      "description": "gSmearglePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TYROGUE",
+      "categoryName": "SCUFFLE",
+      "height": 7,
+      "weight": 210,
+      "description": "gTyroguePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HITMONTOP",
+      "categoryName": "HANDSTAND",
+      "height": 14,
+      "weight": 480,
+      "description": "gHitmontopPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SMOOCHUM",
+      "categoryName": "KISS",
+      "height": 4,
+      "weight": 60,
+      "description": "gSmoochumPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ELEKID",
+      "categoryName": "ELECTRIC",
+      "height": 6,
+      "weight": 235,
+      "description": "gElekidPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MAGBY",
+      "categoryName": "LIVE COAL",
+      "height": 7,
+      "weight": 214,
+      "description": "gMagbyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MILTANK",
+      "categoryName": "MILK COW",
+      "height": 12,
+      "weight": 755,
+      "description": "gMiltankPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BLISSEY",
+      "categoryName": "HAPPINESS",
+      "height": 15,
+      "weight": 468,
+      "description": "gBlisseyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_RAIKOU",
+      "categoryName": "THUNDER",
+      "height": 19,
+      "weight": 1780,
+      "description": "gRaikouPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ENTEI",
+      "categoryName": "VOLCANO",
+      "height": 21,
+      "weight": 1980,
+      "description": "gEnteiPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SUICUNE",
+      "categoryName": "AURORA",
+      "height": 20,
+      "weight": 1870,
+      "description": "gSuicunePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LARVITAR",
+      "categoryName": "ROCK SKIN",
+      "height": 6,
+      "weight": 720,
+      "description": "gLarvitarPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PUPITAR",
+      "categoryName": "HARD SHELL",
+      "height": 12,
+      "weight": 1520,
+      "description": "gPupitarPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TYRANITAR",
+      "categoryName": "ARMOR",
+      "height": 20,
+      "weight": 2020,
+      "description": "gTyranitarPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LUGIA",
+      "categoryName": "DIVING",
+      "height": 52,
+      "weight": 2160,
+      "description": "gLugiaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HO_OH",
+      "categoryName": "RAINBOW",
+      "height": 38,
+      "weight": 1990,
+      "description": "gHoOhPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CELEBI",
+      "categoryName": "TIME TRAVEL",
+      "height": 6,
+      "weight": 50,
+      "description": "gCelebiPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TREECKO",
+      "categoryName": "WOOD GECKO",
+      "height": 5,
+      "weight": 50,
+      "description": "gTreeckoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GROVYLE",
+      "categoryName": "WOOD GECKO",
+      "height": 9,
+      "weight": 216,
+      "description": "gGrovylePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SCEPTILE",
+      "categoryName": "FOREST",
+      "height": 17,
+      "weight": 522,
+      "description": "gSceptilePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TORCHIC",
+      "categoryName": "CHICK",
+      "height": 4,
+      "weight": 25,
+      "description": "gTorchicPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_COMBUSKEN",
+      "categoryName": "YOUNG FOWL",
+      "height": 9,
+      "weight": 195,
+      "description": "gCombuskenPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BLAZIKEN",
+      "categoryName": "BLAZE",
+      "height": 19,
+      "weight": 520,
+      "description": "gBlazikenPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MUDKIP",
+      "categoryName": "MUD FISH",
+      "height": 4,
+      "weight": 76,
+      "description": "gMudkipPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MARSHTOMP",
+      "categoryName": "MUD FISH",
+      "height": 7,
+      "weight": 280,
+      "description": "gMarshtompPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SWAMPERT",
+      "categoryName": "MUD FISH",
+      "height": 15,
+      "weight": 819,
+      "description": "gSwampertPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_POOCHYENA",
+      "categoryName": "BITE",
+      "height": 5,
+      "weight": 136,
+      "description": "gPoochyenaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MIGHTYENA",
+      "categoryName": "BITE",
+      "height": 10,
+      "weight": 370,
+      "description": "gMightyenaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ZIGZAGOON",
+      "categoryName": "TINYRACCOON",
+      "height": 4,
+      "weight": 175,
+      "description": "gZigzagoonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LINOONE",
+      "categoryName": "RUSHING",
+      "height": 5,
+      "weight": 325,
+      "description": "gLinoonePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WURMPLE",
+      "categoryName": "WORM",
+      "height": 3,
+      "weight": 36,
+      "description": "gWurmplePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SILCOON",
+      "categoryName": "COCOON",
+      "height": 6,
+      "weight": 100,
+      "description": "gSilcoonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BEAUTIFLY",
+      "categoryName": "BUTTERFLY",
+      "height": 10,
+      "weight": 284,
+      "description": "gBeautiflyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CASCOON",
+      "categoryName": "COCOON",
+      "height": 7,
+      "weight": 115,
+      "description": "gCascoonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DUSTOX",
+      "categoryName": "POISON MOTH",
+      "height": 12,
+      "weight": 316,
+      "description": "gDustoxPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LOTAD",
+      "categoryName": "WATER WEED",
+      "height": 5,
+      "weight": 26,
+      "description": "gLotadPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LOMBRE",
+      "categoryName": "JOLLY",
+      "height": 12,
+      "weight": 325,
+      "description": "gLombrePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LUDICOLO",
+      "categoryName": "CAREFREE",
+      "height": 15,
+      "weight": 550,
+      "description": "gLudicoloPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SEEDOT",
+      "categoryName": "ACORN",
+      "height": 5,
+      "weight": 40,
+      "description": "gSeedotPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NUZLEAF",
+      "categoryName": "WILY",
+      "height": 10,
+      "weight": 280,
+      "description": "gNuzleafPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SHIFTRY",
+      "categoryName": "WICKED",
+      "height": 13,
+      "weight": 596,
+      "description": "gShiftryPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TAILLOW",
+      "categoryName": "TINYSWALLOW",
+      "height": 3,
+      "weight": 23,
+      "description": "gTaillowPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SWELLOW",
+      "categoryName": "SWALLOW",
+      "height": 7,
+      "weight": 198,
+      "description": "gSwellowPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WINGULL",
+      "categoryName": "SEAGULL",
+      "height": 6,
+      "weight": 95,
+      "description": "gWingullPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PELIPPER",
+      "categoryName": "WATER BIRD",
+      "height": 12,
+      "weight": 280,
+      "description": "gPelipperPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_RALTS",
+      "categoryName": "FEELING",
+      "height": 4,
+      "weight": 66,
+      "description": "gRaltsPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_KIRLIA",
+      "categoryName": "EMOTION",
+      "height": 8,
+      "weight": 202,
+      "description": "gKirliaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GARDEVOIR",
+      "categoryName": "EMBRACE",
+      "height": 16,
+      "weight": 484,
+      "description": "gGardevoirPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SURSKIT",
+      "categoryName": "POND SKATER",
+      "height": 5,
+      "weight": 17,
+      "description": "gSurskitPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MASQUERAIN",
+      "categoryName": "EYEBALL",
+      "height": 8,
+      "weight": 36,
+      "description": "gMasquerainPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SHROOMISH",
+      "categoryName": "MUSHROOM",
+      "height": 4,
+      "weight": 45,
+      "description": "gShroomishPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BRELOOM",
+      "categoryName": "MUSHROOM",
+      "height": 12,
+      "weight": 392,
+      "description": "gBreloomPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SLAKOTH",
+      "categoryName": "SLACKER",
+      "height": 8,
+      "weight": 240,
+      "description": "gSlakothPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_VIGOROTH",
+      "categoryName": "WILD MONKEY",
+      "height": 14,
+      "weight": 465,
+      "description": "gVigorothPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SLAKING",
+      "categoryName": "LAZY",
+      "height": 20,
+      "weight": 1305,
+      "description": "gSlakingPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NINCADA",
+      "categoryName": "TRAINEE",
+      "height": 5,
+      "weight": 55,
+      "description": "gNincadaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NINJASK",
+      "categoryName": "NINJA",
+      "height": 8,
+      "weight": 120,
+      "description": "gNinjaskPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SHEDINJA",
+      "categoryName": "SHED",
+      "height": 8,
+      "weight": 12,
+      "description": "gShedinjaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WHISMUR",
+      "categoryName": "WHISPER",
+      "height": 6,
+      "weight": 163,
+      "description": "gWhismurPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LOUDRED",
+      "categoryName": "BIG VOICE",
+      "height": 10,
+      "weight": 405,
+      "description": "gLoudredPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_EXPLOUD",
+      "categoryName": "LOUD NOISE",
+      "height": 15,
+      "weight": 840,
+      "description": "gExploudPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MAKUHITA",
+      "categoryName": "GUTS",
+      "height": 10,
+      "weight": 864,
+      "description": "gMakuhitaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HARIYAMA",
+      "categoryName": "ARM THRUST",
+      "height": 23,
+      "weight": 2538,
+      "description": "gHariyamaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_AZURILL",
+      "categoryName": "POLKA DOT",
+      "height": 2,
+      "weight": 20,
+      "description": "gAzurillPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NOSEPASS",
+      "categoryName": "COMPASS",
+      "height": 10,
+      "weight": 970,
+      "description": "gNosepassPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SKITTY",
+      "categoryName": "KITTEN",
+      "height": 6,
+      "weight": 110,
+      "description": "gSkittyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DELCATTY",
+      "categoryName": "PRIM",
+      "height": 11,
+      "weight": 326,
+      "description": "gDelcattyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SABLEYE",
+      "categoryName": "DARKNESS",
+      "height": 5,
+      "weight": 110,
+      "description": "gSableyePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MAWILE",
+      "categoryName": "DECEIVER",
+      "height": 6,
+      "weight": 115,
+      "description": "gMawilePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ARON",
+      "categoryName": "IRON ARMOR",
+      "height": 4,
+      "weight": 600,
+      "description": "gAronPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LAIRON",
+      "categoryName": "IRON ARMOR",
+      "height": 9,
+      "weight": 1200,
+      "description": "gLaironPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_AGGRON",
+      "categoryName": "IRON ARMOR",
+      "height": 21,
+      "weight": 3600,
+      "description": "gAggronPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MEDITITE",
+      "categoryName": "MEDITATE",
+      "height": 6,
+      "weight": 112,
+      "description": "gMedititePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MEDICHAM",
+      "categoryName": "MEDITATE",
+      "height": 13,
+      "weight": 315,
+      "description": "gMedichamPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ELECTRIKE",
+      "categoryName": "LIGHTNING",
+      "height": 6,
+      "weight": 152,
+      "description": "gElectrikePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MANECTRIC",
+      "categoryName": "DISCHARGE",
+      "height": 15,
+      "weight": 402,
+      "description": "gManectricPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_PLUSLE",
+      "categoryName": "CHEERING",
+      "height": 4,
+      "weight": 42,
+      "description": "gPluslePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MINUN",
+      "categoryName": "CHEERING",
+      "height": 4,
+      "weight": 42,
+      "description": "gMinunPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_VOLBEAT",
+      "categoryName": "FIREFLY",
+      "height": 7,
+      "weight": 177,
+      "description": "gVolbeatPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ILLUMISE",
+      "categoryName": "FIREFLY",
+      "height": 6,
+      "weight": 177,
+      "description": "gIllumisePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ROSELIA",
+      "categoryName": "THORN",
+      "height": 3,
+      "weight": 20,
+      "description": "gRoseliaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GULPIN",
+      "categoryName": "STOMACH",
+      "height": 4,
+      "weight": 103,
+      "description": "gGulpinPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SWALOT",
+      "categoryName": "POISON BAG",
+      "height": 17,
+      "weight": 800,
+      "description": "gSwalotPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CARVANHA",
+      "categoryName": "SAVAGE",
+      "height": 8,
+      "weight": 208,
+      "description": "gCarvanhaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SHARPEDO",
+      "categoryName": "BRUTAL",
+      "height": 18,
+      "weight": 888,
+      "description": "gSharpedoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WAILMER",
+      "categoryName": "BALL WHALE",
+      "height": 20,
+      "weight": 1300,
+      "description": "gWailmerPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WAILORD",
+      "categoryName": "FLOAT WHALE",
+      "height": 145,
+      "weight": 3980,
+      "description": "gWailordPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_NUMEL",
+      "categoryName": "NUMB",
+      "height": 7,
+      "weight": 240,
+      "description": "gNumelPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CAMERUPT",
+      "categoryName": "ERUPTION",
+      "height": 19,
+      "weight": 2200,
+      "description": "gCameruptPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TORKOAL",
+      "categoryName": "COAL",
+      "height": 5,
+      "weight": 804,
+      "description": "gTorkoalPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SPOINK",
+      "categoryName": "BOUNCE",
+      "height": 7,
+      "weight": 306,
+      "description": "gSpoinkPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GRUMPIG",
+      "categoryName": "MANIPULATE",
+      "height": 9,
+      "weight": 715,
+      "description": "gGrumpigPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SPINDA",
+      "categoryName": "SPOT PANDA",
+      "height": 11,
+      "weight": 50,
+      "description": "gSpindaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TRAPINCH",
+      "categoryName": "ANT PIT",
+      "height": 7,
+      "weight": 150,
+      "description": "gTrapinchPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_VIBRAVA",
+      "categoryName": "VIBRATION",
+      "height": 11,
+      "weight": 153,
+      "description": "gVibravaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_FLYGON",
+      "categoryName": "MYSTIC",
+      "height": 20,
+      "weight": 820,
+      "description": "gFlygonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CACNEA",
+      "categoryName": "CACTUS",
+      "height": 4,
+      "weight": 513,
+      "description": "gCacneaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CACTURNE",
+      "categoryName": "SCARECROW",
+      "height": 13,
+      "weight": 774,
+      "description": "gCacturnePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SWABLU",
+      "categoryName": "COTTON BIRD",
+      "height": 4,
+      "weight": 12,
+      "description": "gSwabluPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ALTARIA",
+      "categoryName": "HUMMING",
+      "height": 11,
+      "weight": 206,
+      "description": "gAltariaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ZANGOOSE",
+      "categoryName": "CAT FERRET",
+      "height": 13,
+      "weight": 403,
+      "description": "gZangoosePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SEVIPER",
+      "categoryName": "FANG SNAKE",
+      "height": 27,
+      "weight": 525,
+      "description": "gSeviperPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LUNATONE",
+      "categoryName": "METEORITE",
+      "height": 10,
+      "weight": 1680,
+      "description": "gLunatonePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SOLROCK",
+      "categoryName": "METEORITE",
+      "height": 12,
+      "weight": 1540,
+      "description": "gSolrockPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BARBOACH",
+      "categoryName": "WHISKERS",
+      "height": 4,
+      "weight": 19,
+      "description": "gBarboachPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WHISCASH",
+      "categoryName": "WHISKERS",
+      "height": 9,
+      "weight": 236,
+      "description": "gWhiscashPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CORPHISH",
+      "categoryName": "RUFFIAN",
+      "height": 6,
+      "weight": 115,
+      "description": "gCorphishPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CRAWDAUNT",
+      "categoryName": "ROGUE",
+      "height": 11,
+      "weight": 328,
+      "description": "gCrawdauntPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BALTOY",
+      "categoryName": "CLAY DOLL",
+      "height": 5,
+      "weight": 215,
+      "description": "gBaltoyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CLAYDOL",
+      "categoryName": "CLAY DOLL",
+      "height": 15,
+      "weight": 1080,
+      "description": "gClaydolPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LILEEP",
+      "categoryName": "SEA LILY",
+      "height": 10,
+      "weight": 238,
+      "description": "gLileepPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CRADILY",
+      "categoryName": "BARNACLE",
+      "height": 15,
+      "weight": 604,
+      "description": "gCradilyPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ANORITH",
+      "categoryName": "OLD SHRIMP",
+      "height": 7,
+      "weight": 125,
+      "description": "gAnorithPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ARMALDO",
+      "categoryName": "PLATE",
+      "height": 15,
+      "weight": 682,
+      "description": "gArmaldoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_FEEBAS",
+      "categoryName": "FISH",
+      "height": 6,
+      "weight": 74,
+      "description": "gFeebasPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_MILOTIC",
+      "categoryName": "TENDER",
+      "height": 62,
+      "weight": 1620,
+      "description": "gMiloticPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CASTFORM",
+      "categoryName": "WEATHER",
+      "height": 3,
+      "weight": 8,
+      "description": "gCastformPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_KECLEON",
+      "categoryName": "COLOR SWAP",
+      "height": 10,
+      "weight": 220,
+      "description": "gKecleonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SHUPPET",
+      "categoryName": "PUPPET",
+      "height": 6,
+      "weight": 23,
+      "description": "gShuppetPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BANETTE",
+      "categoryName": "MARIONETTE",
+      "height": 11,
+      "weight": 125,
+      "description": "gBanettePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DUSKULL",
+      "categoryName": "REQUIEM",
+      "height": 8,
+      "weight": 150,
+      "description": "gDuskullPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DUSCLOPS",
+      "categoryName": "BECKON",
+      "height": 16,
+      "weight": 306,
+      "description": "gDusclopsPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_TROPIUS",
+      "categoryName": "FRUIT",
+      "height": 20,
+      "weight": 1000,
+      "description": "gTropiusPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CHIMECHO",
+      "categoryName": "WIND CHIME",
+      "height": 6,
+      "weight": 10,
+      "description": "gChimechoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_ABSOL",
+      "categoryName": "DISASTER",
+      "height": 12,
+      "weight": 470,
+      "description": "gAbsolPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WYNAUT",
+      "categoryName": "BRIGHT",
+      "height": 6,
+      "weight": 140,
+      "description": "gWynautPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SNORUNT",
+      "categoryName": "SNOW HAT",
+      "height": 7,
+      "weight": 168,
+      "description": "gSnoruntPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GLALIE",
+      "categoryName": "FACE",
+      "height": 15,
+      "weight": 2565,
+      "description": "gGlaliePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SPHEAL",
+      "categoryName": "CLAP",
+      "height": 8,
+      "weight": 395,
+      "description": "gSphealPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SEALEO",
+      "categoryName": "BALL ROLL",
+      "height": 11,
+      "weight": 876,
+      "description": "gSealeoPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_WALREIN",
+      "categoryName": "ICE BREAK",
+      "height": 14,
+      "weight": 1506,
+      "description": "gWalreinPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_CLAMPERL",
+      "categoryName": "BIVALVE",
+      "height": 4,
+      "weight": 525,
+      "description": "gClamperlPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_HUNTAIL",
+      "categoryName": "DEEP SEA",
+      "height": 17,
+      "weight": 270,
+      "description": "gHuntailPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GOREBYSS",
+      "categoryName": "SOUTH SEA",
+      "height": 18,
+      "weight": 226,
+      "description": "gGorebyssPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_RELICANTH",
+      "categoryName": "LONGEVITY",
+      "height": 10,
+      "weight": 234,
+      "description": "gRelicanthPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LUVDISC",
+      "categoryName": "RENDEZVOUS",
+      "height": 6,
+      "weight": 87,
+      "description": "gLuvdiscPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BAGON",
+      "categoryName": "ROCK HEAD",
+      "height": 6,
+      "weight": 421,
+      "description": "gBagonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SHELGON",
+      "categoryName": "ENDURANCE",
+      "height": 11,
+      "weight": 1105,
+      "description": "gShelgonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_SALAMENCE",
+      "categoryName": "DRAGON",
+      "height": 15,
+      "weight": 1026,
+      "description": "gSalamencePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_BELDUM",
+      "categoryName": "IRON BALL",
+      "height": 6,
+      "weight": 952,
+      "description": "gBeldumPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_METANG",
+      "categoryName": "IRON CLAW",
+      "height": 12,
+      "weight": 2025,
+      "description": "gMetangPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_METAGROSS",
+      "categoryName": "IRON LEG",
+      "height": 16,
+      "weight": 5500,
+      "description": "gMetagrossPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_REGIROCK",
+      "categoryName": "ROCK PEAK",
+      "height": 17,
+      "weight": 2300,
+      "description": "gRegirockPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_REGICE",
+      "categoryName": "ICEBERG",
+      "height": 18,
+      "weight": 1750,
+      "description": "gRegicePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_REGISTEEL",
+      "categoryName": "IRON",
+      "height": 19,
+      "weight": 2050,
+      "description": "gRegisteelPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LATIAS",
+      "categoryName": "EON",
+      "height": 14,
+      "weight": 400,
+      "description": "gLatiasPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_LATIOS",
+      "categoryName": "EON",
+      "height": 20,
+      "weight": 600,
+      "description": "gLatiosPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_KYOGRE",
+      "categoryName": "SEA BASIN",
+      "height": 45,
+      "weight": 3520,
+      "description": "gKyogrePokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_GROUDON",
+      "categoryName": "CONTINENT",
+      "height": 35,
+      "weight": 9500,
+      "description": "gGroudonPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_RAYQUAZA",
+      "categoryName": "SKY HIGH",
+      "height": 70,
+      "weight": 2065,
+      "description": "gRayquazaPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_JIRACHI",
+      "categoryName": "WISH",
+      "height": 3,
+      "weight": 11,
+      "description": "gJirachiPokedexText"
+    },
+    {
+      "species": "NATIONAL_DEX_DEOXYS",
+      "categoryName": "DNA",
+      "height": 17,
+      "weight": 608,
+      "description": "gDeoxysPokedexText"
+    }
+  ]
+}

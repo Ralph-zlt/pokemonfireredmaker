@@ -1,0 +1,25 @@
+# ROMs compiladas (preserva apenas multiboot oficiais de data/)
+pokefirered.gba
+*.gba
+!abstracao/data/*.gba
+!projeto-c/data/*.gba
+
+# Artefatos de build e compilação
+*.elf
+*.map
+*.o
+*.sym
+*.1bpp
+*.4bpp
+*.8bpp
+*.gbapal
+*.lz
+
+# Python e sistema
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

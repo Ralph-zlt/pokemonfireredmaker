@@ -1,0 +1,5426 @@
+{
+  "texts": [
+    {
+      "symbol": "gDummyPokedexText",
+      "lines": [
+        "This is a newly discovered POKéMON. It is\\n",
+        "currently under investigation. No detailed\\n",
+        "information is available at this time."
+      ]
+    },
+    {
+      "symbol": "gDummyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBulbasaurPokedexText",
+      "lines": [
+        "There is a plant seed on its back right\\n",
+        "from the day this POKéMON is born.\\n",
+        "The seed slowly grows larger."
+      ]
+    },
+    {
+      "symbol": "gBulbasaurPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gIvysaurPokedexText",
+      "lines": [
+        "There is a plant bulb on its back.\\n",
+        "When it absorbs nutrients, the bulb is said\\n",
+        "to blossom into a large flower."
+      ]
+    },
+    {
+      "symbol": "gIvysaurPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gVenusaurPokedexText",
+      "lines": [
+        "A bewitching aroma wafts from its flower.\\n",
+        "The fragrance becalms those engaged in\\n",
+        "a battle."
+      ]
+    },
+    {
+      "symbol": "gVenusaurPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCharmanderPokedexText",
+      "lines": [
+        "From the time it is born, a flame burns\\n",
+        "at the tip of its tail. Its life would end\\n",
+        "if the flame were to go out."
+      ]
+    },
+    {
+      "symbol": "gCharmanderPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCharmeleonPokedexText",
+      "lines": [
+        "It lashes about with its tail to knock\\n",
+        "down its foe. It then tears up the fallen\\n",
+        "opponent with sharp claws."
+      ]
+    },
+    {
+      "symbol": "gCharmeleonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCharizardPokedexText",
+      "lines": [
+        "Its wings can carry this POKéMON close to\\n",
+        "an altitude of 4,600 feet. It blows out\\n",
+        "fire at very high temperatures."
+      ]
+    },
+    {
+      "symbol": "gCharizardPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSquirtlePokedexText",
+      "lines": [
+        "When it retracts its long neck into its\\n",
+        "shell, it squirts out water with vigorous\\n",
+        "force."
+      ]
+    },
+    {
+      "symbol": "gSquirtlePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWartortlePokedexText",
+      "lines": [
+        "This POKéMON is very popular as a pet.\\n",
+        "Its fur-covered tail is a symbol of its\\n",
+        "longevity."
+      ]
+    },
+    {
+      "symbol": "gWartortlePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBlastoisePokedexText",
+      "lines": [
+        "It crushes its foe under its heavy body\\n",
+        "to cause fainting. In a pinch, it will\\n",
+        "withdraw inside its shell."
+      ]
+    },
+    {
+      "symbol": "gBlastoisePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCaterpiePokedexText",
+      "lines": [
+        "It is covered with a green skin. When it\\n",
+        "grows, it sheds the skin, covers itself\\n",
+        "with silk, and becomes a cocoon."
+      ]
+    },
+    {
+      "symbol": "gCaterpiePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMetapodPokedexText",
+      "lines": [
+        "Even though it is encased in a sturdy\\n",
+        "shell, the body inside is tender.\\n",
+        "It can't withstand a harsh attack."
+      ]
+    },
+    {
+      "symbol": "gMetapodPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gButterfreePokedexText",
+      "lines": [
+        "The wings are protected by rain-repellent\\n",
+        "dust. As a result, this POKéMON can fly\\n",
+        "about even in rain."
+      ]
+    },
+    {
+      "symbol": "gButterfreePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWeedlePokedexText",
+      "lines": [
+        "Often found in forests and grasslands.\\n",
+        "It has a sharp, toxic barb of around two\\n",
+        "inches on top of its head."
+      ]
+    },
+    {
+      "symbol": "gWeedlePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gKakunaPokedexText",
+      "lines": [
+        "This POKéMON is in a temporary stage\\n",
+        "while making its body. It is almost\\n",
+        "completely unable to move on its own."
+      ]
+    },
+    {
+      "symbol": "gKakunaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBeedrillPokedexText",
+      "lines": [
+        "May appear in a swarm. Flies at violent\\n",
+        "speeds, all the while stabbing with the\\n",
+        "toxic stinger on its rear."
+      ]
+    },
+    {
+      "symbol": "gBeedrillPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPidgeyPokedexText",
+      "lines": [
+        "Does not like to fight. It hides in\\n",
+        "tall grass and so on, foraging for food\\n",
+        "such as small bugs."
+      ]
+    },
+    {
+      "symbol": "gPidgeyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPidgeottoPokedexText",
+      "lines": [
+        "The claws on its feet are well developed.\\n",
+        "It can carry prey such as an EXEGGCUTE\\n",
+        "to its nest over 60 miles away."
+      ]
+    },
+    {
+      "symbol": "gPidgeottoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPidgeotPokedexText",
+      "lines": [
+        "It spreads its gorgeous wings widely to\\n",
+        "intimidate enemies. It races through the\\n",
+        "skies at Mach-2 speed."
+      ]
+    },
+    {
+      "symbol": "gPidgeotPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRattataPokedexText",
+      "lines": [
+        "Its fangs are long and very sharp.\\n",
+        "They grow continuously, so it gnaws on\\n",
+        "hard things to whittle them down."
+      ]
+    },
+    {
+      "symbol": "gRattataPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRaticatePokedexText",
+      "lines": [
+        "Its rear feet have three toes each.\\n",
+        "They are webbed, enabling it to swim\\n",
+        "across rivers."
+      ]
+    },
+    {
+      "symbol": "gRaticatePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSpearowPokedexText",
+      "lines": [
+        "It busily flits around here and there.\\n",
+        "Even if it is frail, it can be a tough\\n",
+        "foe that uses MIRROR MOVE."
+      ]
+    },
+    {
+      "symbol": "gSpearowPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gFearowPokedexText",
+      "lines": [
+        "Its huge and magnificent wings can keep it\\n",
+        "aloft in the sky. It can remain flying a\\n",
+        "whole day without landing."
+      ]
+    },
+    {
+      "symbol": "gFearowPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gEkansPokedexText",
+      "lines": [
+        "A very common sight in grassland, etc.\\n",
+        "It flicks its tongue in and out to sense\\n",
+        "danger in its surroundings."
+      ]
+    },
+    {
+      "symbol": "gEkansPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gArbokPokedexText",
+      "lines": [
+        "The pattern on its belly appears to be a\\n",
+        "frightening face. Weak foes will flee just\\n",
+        "at the sight of the pattern."
+      ]
+    },
+    {
+      "symbol": "gArbokPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPikachuPokedexText",
+      "lines": [
+        "It has small electric sacs on both its\\n",
+        "cheeks. If threatened, it looses electric\\n",
+        "charges from the sacs."
+      ]
+    },
+    {
+      "symbol": "gPikachuPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRaichuPokedexText",
+      "lines": [
+        "Its electric charges can reach even\\n",
+        "100,000 volts. Careless contact can cause\\n",
+        "even an Indian elephant to faint."
+      ]
+    },
+    {
+      "symbol": "gRaichuPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSandshrewPokedexText",
+      "lines": [
+        "It burrows and lives underground.\\n",
+        "If threatened, it curls itself up into a\\n",
+        "ball for protection."
+      ]
+    },
+    {
+      "symbol": "gSandshrewPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSandslashPokedexText",
+      "lines": [
+        "It is adept at attacking with the spines\\n",
+        "on its back and its sharp claws while\\n",
+        "quickly scurrying about."
+      ]
+    },
+    {
+      "symbol": "gSandslashPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNidoranFPokedexText",
+      "lines": [
+        "Though small, it must be treated with\\n",
+        "caution because of its powerfully toxic\\n",
+        "barbs. The female has smaller horns."
+      ]
+    },
+    {
+      "symbol": "gNidoranFPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNidorinaPokedexText",
+      "lines": [
+        "The female has a gentle temperament.\\n",
+        "It emits ultrasonic cries that have the\\n",
+        "power to befuddle foes."
+      ]
+    },
+    {
+      "symbol": "gNidorinaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNidoqueenPokedexText",
+      "lines": [
+        "The body is covered by stiff, needle-\\n",
+        "like scales. If it becomes excited,\\n",
+        "the needles bristle outwards."
+      ]
+    },
+    {
+      "symbol": "gNidoqueenPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNidoranMPokedexText",
+      "lines": [
+        "Its large ears are flapped like wings\\n",
+        "when it is listening to distant sounds.\\n",
+        "It extends toxic barbs when angered."
+      ]
+    },
+    {
+      "symbol": "gNidoranMPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNidorinoPokedexText",
+      "lines": [
+        "It is easily angered. By swinging its well-\\n",
+        "developed horn wildly, it can even punch\\n",
+        "through diamond."
+      ]
+    },
+    {
+      "symbol": "gNidorinoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNidokingPokedexText",
+      "lines": [
+        "It is recognized by its rock-hard hide\\n",
+        "and its extended horn. Be careful with\\n",
+        "the horn as it contains venom."
+      ]
+    },
+    {
+      "symbol": "gNidokingPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gClefairyPokedexText",
+      "lines": [
+        "Its adorable appearance makes it popular\\n",
+        "as a pet. However, it is rare and\\n",
+        "difficult to find."
+      ]
+    },
+    {
+      "symbol": "gClefairyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gClefablePokedexText",
+      "lines": [
+        "It has an acute sense of hearing. It can\\n",
+        "easily hear a pin being dropped nearly\\n",
+        "1,100 yards away."
+      ]
+    },
+    {
+      "symbol": "gClefablePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gVulpixPokedexText",
+      "lines": [
+        "While young, it has six gorgeous tails.\\n",
+        "When it grows, several new tails are\\n",
+        "sprouted."
+      ]
+    },
+    {
+      "symbol": "gVulpixPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNinetalesPokedexText",
+      "lines": [
+        "It has nine long tails and fur that \\n",
+        "gleams gold. It is said to live for \\n",
+        "1,000 years."
+      ]
+    },
+    {
+      "symbol": "gNinetalesPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gJigglypuffPokedexText",
+      "lines": [
+        "It captivates foes with its huge, round\\n",
+        "eyes, then lulls them to sleep by singing\\n",
+        "a soothing melody."
+      ]
+    },
+    {
+      "symbol": "gJigglypuffPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWigglytuffPokedexText",
+      "lines": [
+        "Its fur is extremely fine, dense, and\\n",
+        "supple. The exquisitely pleasant fur\\n",
+        "conveys an image of luxury."
+      ]
+    },
+    {
+      "symbol": "gWigglytuffPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gZubatPokedexText",
+      "lines": [
+        "It has no eyes. Instead, it relies on\\n",
+        "its ultrasonic cries for echo location to\\n",
+        "flit about in darkness."
+      ]
+    },
+    {
+      "symbol": "gZubatPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGolbatPokedexText",
+      "lines": [
+        "It clamps down on its prey with needle-\\n",
+        "sharp fangs and drains over 10 ounces of\\n",
+        "blood in one gulp."
+      ]
+    },
+    {
+      "symbol": "gGolbatPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gOddishPokedexText",
+      "lines": [
+        "Its scientific name is “Oddium Wanderus.”\\n",
+        "At night, it is said to walk nearly 1,000\\n",
+        "feet on its two roots."
+      ]
+    },
+    {
+      "symbol": "gOddishPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGloomPokedexText",
+      "lines": [
+        "Its pistils exude an incredibly foul odor.\\n",
+        "The horrid stench can cause fainting at a\\n",
+        "distance of 1.25 miles."
+      ]
+    },
+    {
+      "symbol": "gGloomPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gVileplumePokedexText",
+      "lines": [
+        "Its petals are the largest in the world.\\n",
+        "It fiendishly scatters allergy-causing\\n",
+        "pollen from its petals."
+      ]
+    },
+    {
+      "symbol": "gVileplumePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gParasPokedexText",
+      "lines": [
+        "Growing out of the bug's back are\\n",
+        "mushrooms called tochukaso. The mushrooms\\n",
+        "grow with the bug host."
+      ]
+    },
+    {
+      "symbol": "gParasPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gParasectPokedexText",
+      "lines": [
+        "It scatters toxic spores from the\\n",
+        "mushroom cap. In China, the spores are\\n",
+        "used as herbal medicine."
+      ]
+    },
+    {
+      "symbol": "gParasectPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gVenonatPokedexText",
+      "lines": [
+        "Its eyes act as radar, enabling it to be\\n",
+        "active in darkness. The eyes can also\\n",
+        "shoot powerful beams."
+      ]
+    },
+    {
+      "symbol": "gVenonatPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gVenomothPokedexText",
+      "lines": [
+        "The wings are covered with dustlike\\n",
+        "scales. Every time it flaps its wings, it\\n",
+        "looses highly toxic dust."
+      ]
+    },
+    {
+      "symbol": "gVenomothPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDiglettPokedexText",
+      "lines": [
+        "It burrows through the ground at a\\n",
+        "shallow depth. It leaves raised earth in\\n",
+        "its wake, making it easy to spot."
+      ]
+    },
+    {
+      "symbol": "gDiglettPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDugtrioPokedexText",
+      "lines": [
+        "In battle, it digs through the ground and\\n",
+        "strikes the unsuspecting foe from an\\n",
+        "unexpected direction."
+      ]
+    },
+    {
+      "symbol": "gDugtrioPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMeowthPokedexText",
+      "lines": [
+        "All it does is sleep during the daytime.\\n",
+        "At night, it patrols its territory with its\\n",
+        "eyes aglow."
+      ]
+    },
+    {
+      "symbol": "gMeowthPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPersianPokedexText",
+      "lines": [
+        "Has a vicious temperament. Beware if it\\n",
+        "raises its tail straight up. It is a signal\\n",
+        "that it is about to pounce and bite."
+      ]
+    },
+    {
+      "symbol": "gPersianPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPsyduckPokedexText",
+      "lines": [
+        "It is constantly wracked by a headache.\\n",
+        "When the headache turns intense, it begins\\n",
+        "using mysterious powers."
+      ]
+    },
+    {
+      "symbol": "gPsyduckPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGolduckPokedexText",
+      "lines": [
+        "The forelegs are webbed, helping to make\\n",
+        "it an adept swimmer. It can be seen\\n",
+        "swimming elegantly in lakes, etc."
+      ]
+    },
+    {
+      "symbol": "gGolduckPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMankeyPokedexText",
+      "lines": [
+        "Light and agile on its feet, and ferocious\\n",
+        "in temperament. When angered, it flies into\\n",
+        "an uncontrollable frenzy."
+      ]
+    },
+    {
+      "symbol": "gMankeyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPrimeapePokedexText",
+      "lines": [
+        "It is always outrageously furious. If it\\n",
+        "gives chase, it will tenaciously track the\\n",
+        "target no matter how far."
+      ]
+    },
+    {
+      "symbol": "gPrimeapePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGrowlithePokedexText",
+      "lines": [
+        "Very friendly and faithful to people.\\n",
+        "It will try to repel enemies by barking\\n",
+        "and biting."
+      ]
+    },
+    {
+      "symbol": "gGrowlithePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gArcaninePokedexText",
+      "lines": [
+        "A POKéMON that is described in Chinese\\n",
+        "legends. It is said to race at an\\n",
+        "unbelievable speed."
+      ]
+    },
+    {
+      "symbol": "gArcaninePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPoliwagPokedexText",
+      "lines": [
+        "Its slick black skin is thin and damp.\\n",
+        "A part of its internal organs can be seen\\n",
+        "through the skin as a spiral pattern."
+      ]
+    },
+    {
+      "symbol": "gPoliwagPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPoliwhirlPokedexText",
+      "lines": [
+        "Its two legs are well developed.\\n",
+        "Even though it can live on the ground,\\n",
+        "it prefers living in water."
+      ]
+    },
+    {
+      "symbol": "gPoliwhirlPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPoliwrathPokedexText",
+      "lines": [
+        "An adept swimmer, it knows the front\\n",
+        "crawl, butterfly, and more. It is faster\\n",
+        "than the best human swimmers."
+      ]
+    },
+    {
+      "symbol": "gPoliwrathPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAbraPokedexText",
+      "lines": [
+        "It sleeps for 18 hours a day. It uses a\\n",
+        "variety of extrasensory powers even\\n",
+        "while asleep."
+      ]
+    },
+    {
+      "symbol": "gAbraPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gKadabraPokedexText",
+      "lines": [
+        "It happened one morning - a boy with\\n",
+        "extrasensory powers awoke in bed\\n",
+        "transformed into KADABRA."
+      ]
+    },
+    {
+      "symbol": "gKadabraPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAlakazamPokedexText",
+      "lines": [
+        "It does not like physical attacks very \\n",
+        "much. Instead, it freely uses extra-\\n",
+        "sensory powers to defeat foes."
+      ]
+    },
+    {
+      "symbol": "gAlakazamPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMachopPokedexText",
+      "lines": [
+        "Its whole body is composed of muscles.\\n",
+        "Even though it's the size of a human\\n",
+        "child, it can hurl 100 grown-ups."
+      ]
+    },
+    {
+      "symbol": "gMachopPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMachokePokedexText",
+      "lines": [
+        "Its formidable body never gets tired.\\n",
+        "It helps people by doing work such as\\n",
+        "the moving of heavy goods."
+      ]
+    },
+    {
+      "symbol": "gMachokePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMachampPokedexText",
+      "lines": [
+        "Its four ruggedly developed arms can\\n",
+        "launch a flurry of 1,000 punches in just\\n",
+        "two seconds."
+      ]
+    },
+    {
+      "symbol": "gMachampPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBellsproutPokedexText",
+      "lines": [
+        "Its bud looks like a human face. Because\\n",
+        "of the bud, it is rumored to be a type of\\n",
+        "legendary mandrake plant."
+      ]
+    },
+    {
+      "symbol": "gBellsproutPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWeepinbellPokedexText",
+      "lines": [
+        "The leafy parts act as cutters for\\n",
+        "slashing foes. It spits a fluid that\\n",
+        "dissolves everything."
+      ]
+    },
+    {
+      "symbol": "gWeepinbellPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gVictreebelPokedexText",
+      "lines": [
+        "Lures prey into its mouth with a honeylike\\n",
+        "aroma. The helpless prey is melted with\\n",
+        "a dissolving fluid."
+      ]
+    },
+    {
+      "symbol": "gVictreebelPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTentacoolPokedexText",
+      "lines": [
+        "Its eyes are as transparent as crystals.\\n",
+        "From them, it shoots mysterious\\n",
+        "beams of light."
+      ]
+    },
+    {
+      "symbol": "gTentacoolPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTentacruelPokedexText",
+      "lines": [
+        "It has 80 tentacles that move about\\n",
+        "freely. They can sting, causing poisoning\\n",
+        "and sharp, stabbing pain."
+      ]
+    },
+    {
+      "symbol": "gTentacruelPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGeodudePokedexText",
+      "lines": [
+        "Its round form makes it easy to pick up.\\n",
+        "Some people have used them to hurl\\n",
+        "at each other in a snowball fight."
+      ]
+    },
+    {
+      "symbol": "gGeodudePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGravelerPokedexText",
+      "lines": [
+        "Be careful while hiking on mountain trails.\\n",
+        "GRAVELER may come rolling down the path\\n",
+        "without slowing."
+      ]
+    },
+    {
+      "symbol": "gGravelerPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGolemPokedexText",
+      "lines": [
+        "It is enclosed in a hard shell that is as\\n",
+        "rugged as slabs of rock. It sheds skin\\n",
+        "once a year to grow larger."
+      ]
+    },
+    {
+      "symbol": "gGolemPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPonytaPokedexText",
+      "lines": [
+        "Its body is light, and its legs are\\n",
+        "incredibly powerful. It can clear\\n",
+        "Ayers Rock in one leap."
+      ]
+    },
+    {
+      "symbol": "gPonytaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRapidashPokedexText",
+      "lines": [
+        "It can gallop at a top speed of 150\\n",
+        "miles per hour. It can race as fast as a\\n",
+        "bullet train while ablaze."
+      ]
+    },
+    {
+      "symbol": "gRapidashPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSlowpokePokedexText",
+      "lines": [
+        "It is always vacantly lost in thought, but\\n",
+        "no one knows what it is thinking about.\\n",
+        "It is good at fishing with its tail."
+      ]
+    },
+    {
+      "symbol": "gSlowpokePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSlowbroPokedexText",
+      "lines": [
+        "When a SLOWPOKE went hunting in the sea,\\n",
+        "its tail was bitten by a SHELLDER. That\\n",
+        "made it evolve into SLOWBRO."
+      ]
+    },
+    {
+      "symbol": "gSlowbroPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMagnemitePokedexText",
+      "lines": [
+        "It moves while constantly hovering.\\n",
+        "It discharges THUNDER WAVE and so on\\n",
+        "from the units at its sides."
+      ]
+    },
+    {
+      "symbol": "gMagnemitePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMagnetonPokedexText",
+      "lines": [
+        "A linked cluster formed of several\\n",
+        "MAGNEMITE. It discharges powerful\\n",
+        "magnetic waves at high voltage."
+      ]
+    },
+    {
+      "symbol": "gMagnetonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gFarfetchdPokedexText",
+      "lines": [
+        "It always walks about with a plant stalk\\n",
+        "clamped in its beak. The stalk is used for\\n",
+        "building its nest."
+      ]
+    },
+    {
+      "symbol": "gFarfetchdPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDoduoPokedexText",
+      "lines": [
+        "A two-headed POKéMON that was discovered\\n",
+        "as a sudden mutation. It runs at a pace\\n",
+        "of over 60 miles per hour."
+      ]
+    },
+    {
+      "symbol": "gDoduoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDodrioPokedexText",
+      "lines": [
+        "An odd species that is rarely found.\\n",
+        "The three heads respectively represent\\n",
+        "joy, sadness, and anger."
+      ]
+    },
+    {
+      "symbol": "gDodrioPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSeelPokedexText",
+      "lines": [
+        "Covered with light blue fur, its hide is\\n",
+        "thick and tough. It is active in bitter\\n",
+        "cold of minus 40 degrees Fahrenheit."
+      ]
+    },
+    {
+      "symbol": "gSeelPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDewgongPokedexText",
+      "lines": [
+        "Its body is covered with a pure white\\n",
+        "fur. The colder the weather, the more\\n",
+        "active it becomes."
+      ]
+    },
+    {
+      "symbol": "gDewgongPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGrimerPokedexText",
+      "lines": [
+        "Sludge exposed to X rays from the moon\\n",
+        "transformed into GRIMER. It loves feeding\\n",
+        "on filthy things."
+      ]
+    },
+    {
+      "symbol": "gGrimerPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMukPokedexText",
+      "lines": [
+        "It is usually undetectable because it\\n",
+        "blends in with the ground. Touching it can\\n",
+        "cause terrible poisoning."
+      ]
+    },
+    {
+      "symbol": "gMukPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gShellderPokedexText",
+      "lines": [
+        "It is encased in a shell that is harder\\n",
+        "than diamond. Inside, however, it is\\n",
+        "surprisingly tender."
+      ]
+    },
+    {
+      "symbol": "gShellderPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCloysterPokedexText",
+      "lines": [
+        "Its shell is extremely hard. It cannot be\\n",
+        "shattered, even with a bomb. The shell\\n",
+        "opens only when it is attacking."
+      ]
+    },
+    {
+      "symbol": "gCloysterPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGastlyPokedexText",
+      "lines": [
+        "A being that exists as a thin gas. It can\\n",
+        "topple an Indian elephant by enveloping\\n",
+        "the prey in two seconds."
+      ]
+    },
+    {
+      "symbol": "gGastlyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHaunterPokedexText",
+      "lines": [
+        "If you get the feeling of being watched\\n",
+        "in darkness when nobody is around,\\n",
+        "HAUNTER is there."
+      ]
+    },
+    {
+      "symbol": "gHaunterPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGengarPokedexText",
+      "lines": [
+        "It is said to emerge from darkness to\\n",
+        "steal the lives of those who become lost\\n",
+        "in mountains."
+      ]
+    },
+    {
+      "symbol": "gGengarPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gOnixPokedexText",
+      "lines": [
+        "It usually lives underground. It searches\\n",
+        "for food while boring its way through the\\n",
+        "ground at 50 miles per hour."
+      ]
+    },
+    {
+      "symbol": "gOnixPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDrowzeePokedexText",
+      "lines": [
+        "A descendent of the legendary animal\\n",
+        "baku, which is said to eat dreams. It is\\n",
+        "skilled at hypnotism."
+      ]
+    },
+    {
+      "symbol": "gDrowzeePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHypnoPokedexText",
+      "lines": [
+        "It carries a pendulum-like device. There\\n",
+        "once was an incident in which it took \\n",
+        "away a child it hypnotized."
+      ]
+    },
+    {
+      "symbol": "gHypnoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gKrabbyPokedexText",
+      "lines": [
+        "It can be found near the sea. The large\\n",
+        "pincers grow back if they are torn out of\\n",
+        "their sockets."
+      ]
+    },
+    {
+      "symbol": "gKrabbyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gKinglerPokedexText",
+      "lines": [
+        "Its large and hard pincer has 10,000-\\n",
+        "horsepower strength. However, being so\\n",
+        "big, it is unwieldy to move."
+      ]
+    },
+    {
+      "symbol": "gKinglerPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gVoltorbPokedexText",
+      "lines": [
+        "A life-form whose identity is unknown.\\n",
+        "It is said to SCREECH or suddenly\\n",
+        "SELFDESTRUCT."
+      ]
+    },
+    {
+      "symbol": "gVoltorbPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gElectrodePokedexText",
+      "lines": [
+        "It explodes in response to even minor\\n",
+        "stimuli. It is feared, with the nickname\\n",
+        "of “The Bomb Ball.”"
+      ]
+    },
+    {
+      "symbol": "gElectrodePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gExeggcutePokedexText",
+      "lines": [
+        "Even though it appears to be eggs of\\n",
+        "some sort, it was discovered to be a life-\\n",
+        "form more like plant seeds."
+      ]
+    },
+    {
+      "symbol": "gExeggcutePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gExeggutorPokedexText",
+      "lines": [
+        "It is called “The Walking Tropical\\n",
+        "Rainforest.” Each of the nuts has\\n",
+        "a face and a will of its own."
+      ]
+    },
+    {
+      "symbol": "gExeggutorPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCubonePokedexText",
+      "lines": [
+        "It wears the skull of its dead mother on\\n",
+        "its head. When it becomes lonesome, it is\\n",
+        "said to cry loudly."
+      ]
+    },
+    {
+      "symbol": "gCubonePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMarowakPokedexText",
+      "lines": [
+        "It is small and was originally very weak.\\n",
+        "Its temperament turned ferocious when it\\n",
+        "began using bones."
+      ]
+    },
+    {
+      "symbol": "gMarowakPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHitmonleePokedexText",
+      "lines": [
+        "The legs freely contract and stretch.\\n",
+        "The stretchy legs allow it to hit a\\n",
+        "distant foe with a rising kick."
+      ]
+    },
+    {
+      "symbol": "gHitmonleePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHitmonchanPokedexText",
+      "lines": [
+        "The spirit of a pro boxer has infused this\\n",
+        "POKéMON. It throws punches that are\\n",
+        "faster than a bullet train."
+      ]
+    },
+    {
+      "symbol": "gHitmonchanPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLickitungPokedexText",
+      "lines": [
+        "Its tongue is twice the length of its\\n",
+        "body. It can be moved like an arm for\\n",
+        "grabbing food and attacking."
+      ]
+    },
+    {
+      "symbol": "gLickitungPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gKoffingPokedexText",
+      "lines": [
+        "Its thin, balloon-like body is inflated by\\n",
+        "horribly toxic gases. It reeks when it is\\n",
+        "nearby."
+      ]
+    },
+    {
+      "symbol": "gKoffingPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWeezingPokedexText",
+      "lines": [
+        "Very rarely, a sudden mutation can result\\n",
+        "in two small KOFFING twins becoming\\n",
+        "conjoined as a WEEZING."
+      ]
+    },
+    {
+      "symbol": "gWeezingPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRhyhornPokedexText",
+      "lines": [
+        "Strong, but not too bright, this POKéMON\\n",
+        "can shatter even a skyscraper with its\\n",
+        "charging TACKLES."
+      ]
+    },
+    {
+      "symbol": "gRhyhornPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRhydonPokedexText",
+      "lines": [
+        "It begins walking on its hind legs after\\n",
+        "evolution. It can punch holes through\\n",
+        "boulders with its horn."
+      ]
+    },
+    {
+      "symbol": "gRhydonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gChanseyPokedexText",
+      "lines": [
+        "It lays several eggs a day. The eggs are\\n",
+        "apparently rich in nutrients and extremely\\n",
+        "delicious."
+      ]
+    },
+    {
+      "symbol": "gChanseyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTangelaPokedexText",
+      "lines": [
+        "Blue plant vines cloak the POKéMON's\\n",
+        "identity in a tangled mass. It entangles\\n",
+        "anything that gets close."
+      ]
+    },
+    {
+      "symbol": "gTangelaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gKangaskhanPokedexText",
+      "lines": [
+        "The female raises its offspring in a pouch\\n",
+        "on its belly. It is skilled at attacking\\n",
+        "using COMET PUNCH."
+      ]
+    },
+    {
+      "symbol": "gKangaskhanPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHorseaPokedexText",
+      "lines": [
+        "It maintains balance using its tail, which\\n",
+        "is wound up like a coil. It may spray ink\\n",
+        "from its mouth."
+      ]
+    },
+    {
+      "symbol": "gHorseaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSeadraPokedexText",
+      "lines": [
+        "Its body bristles with sharp spikes.\\n",
+        "Carelessly trying to touch it could cause\\n",
+        "fainting from the spikes."
+      ]
+    },
+    {
+      "symbol": "gSeadraPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGoldeenPokedexText",
+      "lines": [
+        "Its dorsal and pectoral fins are strongly\\n",
+        "developed like muscles. It can swim at a\\n",
+        "speed of five knots."
+      ]
+    },
+    {
+      "symbol": "gGoldeenPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSeakingPokedexText",
+      "lines": [
+        "The horn on its head is sharp like a\\n",
+        "drill. It bores a hole in a boulder to\\n",
+        "make its nest."
+      ]
+    },
+    {
+      "symbol": "gSeakingPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gStaryuPokedexText",
+      "lines": [
+        "It appears in large numbers by seashores.\\n",
+        "At night, its central core flashes with a\\n",
+        "red light."
+      ]
+    },
+    {
+      "symbol": "gStaryuPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gStarmiePokedexText",
+      "lines": [
+        "This POKéMON has a geometric body.\\n",
+        "Because of its body, the locals suspect\\n",
+        "that it is an alien creature."
+      ]
+    },
+    {
+      "symbol": "gStarmiePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMrmimePokedexText",
+      "lines": [
+        "It is adept at conning people. It is said\\n",
+        "to be able to create walls out of thin\\n",
+        "air by miming."
+      ]
+    },
+    {
+      "symbol": "gMrmimePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gScytherPokedexText",
+      "lines": [
+        "It tears and shreds prey with its wickedly\\n",
+        "sharp scythes. It very rarely spreads its\\n",
+        "wings to fly."
+      ]
+    },
+    {
+      "symbol": "gScytherPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gJynxPokedexText",
+      "lines": [
+        "It speaks using a language that sounds\\n",
+        "human. Research is under way to determine\\n",
+        "what is being said."
+      ]
+    },
+    {
+      "symbol": "gJynxPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gElectabuzzPokedexText",
+      "lines": [
+        "It loves to feed on strong electricity.\\n",
+        "It occasionally appears around large\\n",
+        "power plants and so on."
+      ]
+    },
+    {
+      "symbol": "gElectabuzzPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMagmarPokedexText",
+      "lines": [
+        "Found near the mouth of a volcano.\\n",
+        "This fire-breather's body temperature is\\n",
+        "nearly 2,200 degrees Fahrenheit."
+      ]
+    },
+    {
+      "symbol": "gMagmarPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPinsirPokedexText",
+      "lines": [
+        "Its two long pincer horns are powerful.\\n",
+        "Once they grip an enemy, they won't\\n",
+        "release until the foe is torn."
+      ]
+    },
+    {
+      "symbol": "gPinsirPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTaurosPokedexText",
+      "lines": [
+        "When it is about to TACKLE, it whips\\n",
+        "its body repeatedly with its three\\n",
+        "long tails."
+      ]
+    },
+    {
+      "symbol": "gTaurosPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMagikarpPokedexText",
+      "lines": [
+        "It is virtually worthless in terms of both\\n",
+        "power and speed. It is the most weak and\\n",
+        "pathetic POKéMON in the world."
+      ]
+    },
+    {
+      "symbol": "gMagikarpPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGyaradosPokedexText",
+      "lines": [
+        "It has an extremely aggressive nature.\\n",
+        "The HYPER BEAM it shoots from its mouth\\n",
+        "totally incinerates all targets."
+      ]
+    },
+    {
+      "symbol": "gGyaradosPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLaprasPokedexText",
+      "lines": [
+        "Its high intelligence enables it to\\n",
+        "understand human speech. It likes to ferry\\n",
+        "people on its back."
+      ]
+    },
+    {
+      "symbol": "gLaprasPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDittoPokedexText",
+      "lines": [
+        "It can freely recombine its own cellular\\n",
+        "structure to transform into other life-\\n",
+        "forms."
+      ]
+    },
+    {
+      "symbol": "gDittoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gEeveePokedexText",
+      "lines": [
+        "An extremely rare POKéMON that may\\n",
+        "evolve in a number of different ways\\n",
+        "depending on stimuli."
+      ]
+    },
+    {
+      "symbol": "gEeveePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gVaporeonPokedexText",
+      "lines": [
+        "Its body's cellular structure is similar to\\n",
+        "the molecular composition of water.\\n",
+        "It can melt invisibly in water."
+      ]
+    },
+    {
+      "symbol": "gVaporeonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gJolteonPokedexText",
+      "lines": [
+        "If it is angered or startled, the fur all\\n",
+        "over its body bristles like sharp needles\\n",
+        "that pierce foes."
+      ]
+    },
+    {
+      "symbol": "gJolteonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gFlareonPokedexText",
+      "lines": [
+        "It has a flame bag inside its body. After\\n",
+        "inhaling deeply, it blows out flames of\\n",
+        "nearly 3,100 degrees Fahrenheit."
+      ]
+    },
+    {
+      "symbol": "gFlareonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPorygonPokedexText",
+      "lines": [
+        "Using the most advanced technologies,\\n",
+        "scientists finally succeeded in making the\\n",
+        "first artificial POKéMON."
+      ]
+    },
+    {
+      "symbol": "gPorygonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gOmanytePokedexText",
+      "lines": [
+        "A prehistoric POKéMON that lived in the\\n",
+        "primordial sea, it swims by twisting its\\n",
+        "10 tentacles about."
+      ]
+    },
+    {
+      "symbol": "gOmanytePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gOmastarPokedexText",
+      "lines": [
+        "Its tentacles are highly developed as if\\n",
+        "they are hands and feet. As soon as it\\n",
+        "ensnares prey, it bites."
+      ]
+    },
+    {
+      "symbol": "gOmastarPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gKabutoPokedexText",
+      "lines": [
+        "This POKéMON was regenerated from the\\n",
+        "fossil of an ancient creature. It protects\\n",
+        "itself with a hard shell."
+      ]
+    },
+    {
+      "symbol": "gKabutoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gKabutopsPokedexText",
+      "lines": [
+        "It swims freely through water. It catches\\n",
+        "prey with its scythe-like arms and drains\\n",
+        "the victim's fluids."
+      ]
+    },
+    {
+      "symbol": "gKabutopsPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAerodactylPokedexText",
+      "lines": [
+        "It was regenerated from a dinosaur's\\n",
+        "genetic matter that was found in amber.\\n",
+        "It flies with high-pitched cries."
+      ]
+    },
+    {
+      "symbol": "gAerodactylPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSnorlaxPokedexText",
+      "lines": [
+        "It is not satisfied unless it eats over 880\\n",
+        "pounds of food every day. When it is done\\n",
+        "eating, it goes promptly to sleep."
+      ]
+    },
+    {
+      "symbol": "gSnorlaxPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gArticunoPokedexText",
+      "lines": [
+        "One of the legendary bird POKéMON.\\n",
+        "With its long tail trailing behind, its\\n",
+        "flying form is magnificent."
+      ]
+    },
+    {
+      "symbol": "gArticunoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gZapdosPokedexText",
+      "lines": [
+        "One of the legendary bird POKéMON.\\n",
+        "While it is flying, it makes crackling and\\n",
+        "snapping sounds."
+      ]
+    },
+    {
+      "symbol": "gZapdosPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMoltresPokedexText",
+      "lines": [
+        "One of the legendary bird POKéMON.\\n",
+        "Those seeing it are overwhelmed by its\\n",
+        "orange wings that seem to be on fire."
+      ]
+    },
+    {
+      "symbol": "gMoltresPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDratiniPokedexText",
+      "lines": [
+        "Even the young can exceed 6.5 feet in\\n",
+        "length. It grows larger by repeatedly\\n",
+        "shedding skin."
+      ]
+    },
+    {
+      "symbol": "gDratiniPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDragonairPokedexText",
+      "lines": [
+        "It is said to live in seas and lakes.\\n",
+        "Even though it has no wings, it has been\\n",
+        "seen flying occasionally."
+      ]
+    },
+    {
+      "symbol": "gDragonairPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDragonitePokedexText",
+      "lines": [
+        "It can fly in spite of its big and bulky\\n",
+        "physique. It circles the globe in just\\n",
+        "16 hours."
+      ]
+    },
+    {
+      "symbol": "gDragonitePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMewtwoPokedexText",
+      "lines": [
+        "A POKéMON whose genetic code was\\n",
+        "repeatedly recombined for research.\\n",
+        "It turned vicious as a result."
+      ]
+    },
+    {
+      "symbol": "gMewtwoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMewPokedexText",
+      "lines": [
+        "A POKéMON of South America that was\\n",
+        "thought to have been extinct. It is very\\n",
+        "intelligent and learns any move."
+      ]
+    },
+    {
+      "symbol": "gMewPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gChikoritaPokedexText",
+      "lines": [
+        "Its pleasantly aromatic leaves have the\\n",
+        "Its pleasantly aromatic leaf has the\\n",
+        "ability to check the humidity and\\n",
+        "temperature."
+      ]
+    },
+    {
+      "symbol": "gChikoritaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBayleefPokedexText",
+      "lines": [
+        "A spicy aroma emanates from around its\\n",
+        "neck. The aroma acts as a stimulant to\\n",
+        "restore health."
+      ]
+    },
+    {
+      "symbol": "gBayleefPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMeganiumPokedexText",
+      "lines": [
+        "MEGANIUM's breath has the power to revive\\n",
+        "dead grass and plants. It can make them\\n",
+        "healthy again."
+      ]
+    },
+    {
+      "symbol": "gMeganiumPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCyndaquilPokedexText",
+      "lines": [
+        "It usually stays hunched over. If it is\\n",
+        "angry or surprised, it shoots flames out\\n",
+        "of its back."
+      ]
+    },
+    {
+      "symbol": "gCyndaquilPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gQuilavaPokedexText",
+      "lines": [
+        "This POKéMON is fully covered by\\n",
+        "nonflammable fur. It can withstand any\\n",
+        "kind of fire attack."
+      ]
+    },
+    {
+      "symbol": "gQuilavaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTyphlosionPokedexText",
+      "lines": [
+        "It has a secret, devastating move. It\\n",
+        "rubs its blazing fur together to cause\\n",
+        "huge explosions."
+      ]
+    },
+    {
+      "symbol": "gTyphlosionPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTotodilePokedexText",
+      "lines": [
+        "It is small but rough and tough. It won't\\n",
+        "hesitate to take a bite out of anything\\n",
+        "that moves."
+      ]
+    },
+    {
+      "symbol": "gTotodilePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCroconawPokedexText",
+      "lines": [
+        "It opens its huge jaws wide when\\n",
+        "attacking. If it loses any fangs while\\n",
+        "biting, they grow back in."
+      ]
+    },
+    {
+      "symbol": "gCroconawPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gFeraligatrPokedexText",
+      "lines": [
+        "It is hard for it to support its own\\n",
+        "weight out of water, so it gets down on\\n",
+        "all fours. But it moves fast."
+      ]
+    },
+    {
+      "symbol": "gFeraligatrPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSentretPokedexText",
+      "lines": [
+        "It stands on its tail so it can see a long\\n",
+        "way. If it spots an enemy, it cries loudly\\n",
+        "to warn its kind."
+      ]
+    },
+    {
+      "symbol": "gSentretPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gFurretPokedexText",
+      "lines": [
+        "There is no telling where its tail begins.\\n",
+        "Despite its short legs, it is quick at\\n",
+        "hunting RATTATA."
+      ]
+    },
+    {
+      "symbol": "gFurretPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHoothootPokedexText",
+      "lines": [
+        "It has a perfect sense of time. Whatever\\n",
+        "happens, it keeps rhythm by precisely\\n",
+        "tilting its head in time."
+      ]
+    },
+    {
+      "symbol": "gHoothootPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNoctowlPokedexText",
+      "lines": [
+        "When it needs to think, it rotates its head\\n",
+        "180 degrees to sharpen its intellectual\\n",
+        "power."
+      ]
+    },
+    {
+      "symbol": "gNoctowlPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLedybaPokedexText",
+      "lines": [
+        "When the weather turns cold, numerous\\n",
+        "LEDYBA gather from everywhere to cluster\\n",
+        "and keep each other warm."
+      ]
+    },
+    {
+      "symbol": "gLedybaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLedianPokedexText",
+      "lines": [
+        "The star patterns on its back grow larger\\n",
+        "or smaller depending on the number of\\n",
+        "stars in the night sky."
+      ]
+    },
+    {
+      "symbol": "gLedianPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSpinarakPokedexText",
+      "lines": [
+        "It spins a web using fine--but durable--\\n",
+        "thread. It then waits patiently for prey\\n",
+        "to be trapped."
+      ]
+    },
+    {
+      "symbol": "gSpinarakPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAriadosPokedexText",
+      "lines": [
+        "A single strand of a special string is\\n",
+        "endlessly spun out of its rear. The string\\n",
+        "leads back to its nest."
+      ]
+    },
+    {
+      "symbol": "gAriadosPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCrobatPokedexText",
+      "lines": [
+        "The development of wings on its legs\\n",
+        "enables it to fly fast but also makes it\\n",
+        "tough to stop and rest."
+      ]
+    },
+    {
+      "symbol": "gCrobatPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gChinchouPokedexText",
+      "lines": [
+        "On the dark ocean floor, its only means\\n",
+        "of communication is its constantly\\n",
+        "flashing lights."
+      ]
+    },
+    {
+      "symbol": "gChinchouPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLanturnPokedexText",
+      "lines": [
+        "It blinds prey with an intense burst of\\n",
+        "light, then swallows the immobilized prey\\n",
+        "in a single gulp."
+      ]
+    },
+    {
+      "symbol": "gLanturnPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPichuPokedexText",
+      "lines": [
+        "Despite its small size, it can zap even\\n",
+        "adult humans. However, if it does so, it\\n",
+        "also surprises itself."
+      ]
+    },
+    {
+      "symbol": "gPichuPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCleffaPokedexText",
+      "lines": [
+        "When numerous meteors illuminate the\\n",
+        "night sky, sightings of CLEFFA strangely\\n",
+        "increase."
+      ]
+    },
+    {
+      "symbol": "gCleffaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gIgglybuffPokedexText",
+      "lines": [
+        "Its extremely flexible and elastic body\\n",
+        "makes it bounce continuously--anytime,\\n",
+        "anywhere."
+      ]
+    },
+    {
+      "symbol": "gIgglybuffPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTogepiPokedexText",
+      "lines": [
+        "A proverb claims that happiness will come\\n",
+        "to anyone who can make a sleeping TOGEPI\\n",
+        "stand up."
+      ]
+    },
+    {
+      "symbol": "gTogepiPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTogeticPokedexText",
+      "lines": [
+        "It grows dispirited if it is not with kind\\n",
+        "people. It can float in midair without\\n",
+        "moving its wings."
+      ]
+    },
+    {
+      "symbol": "gTogeticPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNatuPokedexText",
+      "lines": [
+        "It usually forages for food on the ground\\n",
+        "but may, on rare occasions, hop onto\\n",
+        "branches to peck at shoots."
+      ]
+    },
+    {
+      "symbol": "gNatuPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gXatuPokedexText",
+      "lines": [
+        "In South America, it is said that its right\\n",
+        "eye sees the future and its left eye\\n",
+        "views the past."
+      ]
+    },
+    {
+      "symbol": "gXatuPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMareepPokedexText",
+      "lines": [
+        "Its fleece grows continually. In the\\n",
+        "summer, the fleece is fully shed, but it\\n",
+        "grows back in a week."
+      ]
+    },
+    {
+      "symbol": "gMareepPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gFlaaffyPokedexText",
+      "lines": [
+        "Its fluffy fleece easily stores\\n",
+        "electricity. Its rubbery hide keeps it\\n",
+        "from being electrocuted."
+      ]
+    },
+    {
+      "symbol": "gFlaaffyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAmpharosPokedexText",
+      "lines": [
+        "The bright light on its tail can be seen\\n",
+        "far away. It has been treasured since\\n",
+        "ancient times as a beacon."
+      ]
+    },
+    {
+      "symbol": "gAmpharosPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBellossomPokedexText",
+      "lines": [
+        "Plentiful in the tropics. When it dances,\\n",
+        "its petals rub together and make a\\n",
+        "pleasant ringing sound."
+      ]
+    },
+    {
+      "symbol": "gBellossomPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMarillPokedexText",
+      "lines": [
+        "The end of its tail serves as a buoy that\\n",
+        "keeps it from drowning, even in a vicious\\n",
+        "current."
+      ]
+    },
+    {
+      "symbol": "gMarillPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAzumarillPokedexText",
+      "lines": [
+        "When it plays in water, it rolls up its\\n",
+        "elongated ears to prevent their insides\\n",
+        "from getting wet."
+      ]
+    },
+    {
+      "symbol": "gAzumarillPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSudowoodoPokedexText",
+      "lines": [
+        "It disguises itself as a tree to avoid\\n",
+        "attack. It hates water, so it will\\n",
+        "disappear if it starts raining."
+      ]
+    },
+    {
+      "symbol": "gSudowoodoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPolitoedPokedexText",
+      "lines": [
+        "Whenever three or more of these get\\n",
+        "together, they sing in a loud voice that\\n",
+        "sounds like bellowing."
+      ]
+    },
+    {
+      "symbol": "gPolitoedPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHoppipPokedexText",
+      "lines": [
+        "Its body is so light, it must grip the\\n",
+        "ground firmly with its feet to keep from\\n",
+        "being blown away."
+      ]
+    },
+    {
+      "symbol": "gHoppipPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSkiploomPokedexText",
+      "lines": [
+        "It spreads its petals to absorb sunlight.\\n",
+        "It also floats in the air to get closer to\\n",
+        "the sun."
+      ]
+    },
+    {
+      "symbol": "gSkiploomPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gJumpluffPokedexText",
+      "lines": [
+        "It drifts on seasonal winds and spreads\\n",
+        "its cotton-like spores all over the world \\n",
+        "to make more offspring."
+      ]
+    },
+    {
+      "symbol": "gJumpluffPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAipomPokedexText",
+      "lines": [
+        "It lives atop tall trees. When leaping\\n",
+        "from branch to branch, it deftly uses its\\n",
+        "tail for balance."
+      ]
+    },
+    {
+      "symbol": "gAipomPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSunkernPokedexText",
+      "lines": [
+        "It lives by drinking only dewdrops from\\n",
+        "under the leaves of plants. It is said\\n",
+        "that it eats nothing else."
+      ]
+    },
+    {
+      "symbol": "gSunkernPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSunfloraPokedexText",
+      "lines": [
+        "In the daytime, it rushes about in a\\n",
+        "hectic manner, but it comes to a complete\\n",
+        "stop when the sun sets."
+      ]
+    },
+    {
+      "symbol": "gSunfloraPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gYanmaPokedexText",
+      "lines": [
+        "Its large eyes can scan 360 degrees.\\n",
+        "It looks in all directions to seek out\\n",
+        "insects as its prey."
+      ]
+    },
+    {
+      "symbol": "gYanmaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWooperPokedexText",
+      "lines": [
+        "When it walks around on the ground,\\n",
+        "it coats its body with a slimy, poisonous\\n",
+        "film."
+      ]
+    },
+    {
+      "symbol": "gWooperPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gQuagsirePokedexText",
+      "lines": [
+        "Due to its relaxed and carefree attitude,\\n",
+        "it often bumps its head on boulders and\\n",
+        "boat hulls as it swims."
+      ]
+    },
+    {
+      "symbol": "gQuagsirePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gEspeonPokedexText",
+      "lines": [
+        "By reading air currents, it can predict\\n",
+        "things such as the weather or its foe's\\n",
+        "next move."
+      ]
+    },
+    {
+      "symbol": "gEspeonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gUmbreonPokedexText",
+      "lines": [
+        "When darkness falls, the rings on its body\\n",
+        "begin to glow, striking fear in the hearts\\n",
+        "of anyone nearby."
+      ]
+    },
+    {
+      "symbol": "gUmbreonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMurkrowPokedexText",
+      "lines": [
+        "It is said that when chased, it lures its\\n",
+        "attacker onto dark mountain trails where\\n",
+        "the foe will get lost."
+      ]
+    },
+    {
+      "symbol": "gMurkrowPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSlowkingPokedexText",
+      "lines": [
+        "When its head was bitten, toxins entered\\n",
+        "SLOWPOKE's head and unlocked an\\n",
+        "extraordinary power."
+      ]
+    },
+    {
+      "symbol": "gSlowkingPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMisdreavusPokedexText",
+      "lines": [
+        "It loves to bite and yank people's hair\\n",
+        "from behind without warning, just to see\\n",
+        "their shocked reactions."
+      ]
+    },
+    {
+      "symbol": "gMisdreavusPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gUnownPokedexText",
+      "lines": [
+        "Its flat, thin body is always stuck on\\n",
+        "walls. Its shape appears to have some\\n",
+        "meaning."
+      ]
+    },
+    {
+      "symbol": "gUnownPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWobbuffetPokedexText",
+      "lines": [
+        "To keep its pitch-black tail hidden, it\\n",
+        "lives quietly in the darkness. It is never\\n",
+        "first to attack."
+      ]
+    },
+    {
+      "symbol": "gWobbuffetPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGirafarigPokedexText",
+      "lines": [
+        "Its tail, which also contains a small\\n",
+        "brain, may bite on its own if it notices an\\n",
+        "alluring smell."
+      ]
+    },
+    {
+      "symbol": "gGirafarigPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPinecoPokedexText",
+      "lines": [
+        "It hangs and waits for flying-insect prey\\n",
+        "to come near. It does not move about\\n",
+        "much on its own."
+      ]
+    },
+    {
+      "symbol": "gPinecoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gForretressPokedexText",
+      "lines": [
+        "It remains immovably rooted to its tree.\\n",
+        "It scatters pieces of its hard shell to\\n",
+        "drive its enemies away."
+      ]
+    },
+    {
+      "symbol": "gForretressPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDunsparcePokedexText",
+      "lines": [
+        "If spotted, it escapes by burrowing with\\n",
+        "its tail. It can hover just slightly using\\n",
+        "its wings."
+      ]
+    },
+    {
+      "symbol": "gDunsparcePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGligarPokedexText",
+      "lines": [
+        "It usually clings to cliffs. When it spots\\n",
+        "its prey, it spreads its wings and glides\\n",
+        "down to attack."
+      ]
+    },
+    {
+      "symbol": "gGligarPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSteelixPokedexText",
+      "lines": [
+        "It is said that if an ONIX lives for over\\n",
+        "100 years, its composition changes to\\n",
+        "become diamond-like."
+      ]
+    },
+    {
+      "symbol": "gSteelixPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSnubbullPokedexText",
+      "lines": [
+        "It has an active, playful nature. Many\\n",
+        "women like to frolic with it because of\\n",
+        "its affectionate ways."
+      ]
+    },
+    {
+      "symbol": "gSnubbullPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGranbullPokedexText",
+      "lines": [
+        "Because its fangs are too heavy, it\\n",
+        "always keeps its head tilted down.\\n",
+        "However, its BITE is powerful."
+      ]
+    },
+    {
+      "symbol": "gGranbullPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gQwilfishPokedexText",
+      "lines": [
+        "The small spikes covering its body\\n",
+        "developed from scales. They inject a\\n",
+        "toxin that causes fainting."
+      ]
+    },
+    {
+      "symbol": "gQwilfishPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gScizorPokedexText",
+      "lines": [
+        "Its wings are not used for flying.\\n",
+        "They are flapped at high speed to adjust\\n",
+        "its body temperature."
+      ]
+    },
+    {
+      "symbol": "gScizorPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gShucklePokedexText",
+      "lines": [
+        "It stores BERRIES inside its shell.\\n",
+        "To avoid attacks, it hides beneath rocks\\n",
+        "and remains completely still."
+      ]
+    },
+    {
+      "symbol": "gShucklePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHeracrossPokedexText",
+      "lines": [
+        "Usually docile, but if disturbed while\\n",
+        "sipping honey, it chases off the intruder\\n",
+        "with its horn."
+      ]
+    },
+    {
+      "symbol": "gHeracrossPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSneaselPokedexText",
+      "lines": [
+        "Vicious in nature, it drives PIDGEY from\\n",
+        "their nests and feasts on the eggs that\\n",
+        "are left behind."
+      ]
+    },
+    {
+      "symbol": "gSneaselPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTeddiursaPokedexText",
+      "lines": [
+        "Before food becomes scarce in wintertime,\\n",
+        "its habit is to hoard food in many hidden\\n",
+        "locations."
+      ]
+    },
+    {
+      "symbol": "gTeddiursaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gUrsaringPokedexText",
+      "lines": [
+        "With its ability to distinguish any smell,\\n",
+        "it unfailingly finds all food buried deep\\n",
+        "underground."
+      ]
+    },
+    {
+      "symbol": "gUrsaringPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSlugmaPokedexText",
+      "lines": [
+        "A common sight in volcanic areas, it\\n",
+        "slowly slithers around in a constant\\n",
+        "search for warm places."
+      ]
+    },
+    {
+      "symbol": "gSlugmaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMagcargoPokedexText",
+      "lines": [
+        "Its brittle shell occasionally spouts\\n",
+        "intense flames that circulate throughout\\n",
+        "its body."
+      ]
+    },
+    {
+      "symbol": "gMagcargoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSwinubPokedexText",
+      "lines": [
+        "If it smells something enticing, it dashes\\n",
+        "off headlong to find the source of the\\n",
+        "aroma."
+      ]
+    },
+    {
+      "symbol": "gSwinubPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPiloswinePokedexText",
+      "lines": [
+        "If it charges at an enemy, the hairs on\\n",
+        "its back stand up straight. It is very\\n",
+        "sensitive to sound."
+      ]
+    },
+    {
+      "symbol": "gPiloswinePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCorsolaPokedexText",
+      "lines": [
+        "In a south sea nation, the people live in\\n",
+        "communities that are built on groups of\\n",
+        "these POKéMON."
+      ]
+    },
+    {
+      "symbol": "gCorsolaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRemoraidPokedexText",
+      "lines": [
+        "Using its dorsal fin as a suction pad, it\\n",
+        "clings to a MANTINE's underside to\\n",
+        "scavenge for leftovers."
+      ]
+    },
+    {
+      "symbol": "gRemoraidPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gOctilleryPokedexText",
+      "lines": [
+        "It instinctively sneaks into rocky holes.\\n",
+        "If it gets sleepy, it steals the nest of a\\n",
+        "fellow OCTILLERY."
+      ]
+    },
+    {
+      "symbol": "gOctilleryPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDelibirdPokedexText",
+      "lines": [
+        "It nests at the edge of sharp cliffs.\\n",
+        "It spends all day carrying food to its\\n",
+        "awaiting chicks."
+      ]
+    },
+    {
+      "symbol": "gDelibirdPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMantinePokedexText",
+      "lines": [
+        "Swimming freely in open seas, it may fly\\n",
+        "out of the water and over the waves if it\\n",
+        "builds up enough speed."
+      ]
+    },
+    {
+      "symbol": "gMantinePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSkarmoryPokedexText",
+      "lines": [
+        "After nesting in bramble bushes, the wings\\n",
+        "of its chicks grow hard from scratches by\\n",
+        "thorns."
+      ]
+    },
+    {
+      "symbol": "gSkarmoryPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHoundourPokedexText",
+      "lines": [
+        "To corner prey, they check each other's\\n",
+        "location using barks that only they can\\n",
+        "understand."
+      ]
+    },
+    {
+      "symbol": "gHoundourPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHoundoomPokedexText",
+      "lines": [
+        "Upon hearing its eerie howls, other\\n",
+        "POKéMON get the shivers and head straight\\n",
+        "back to their nests."
+      ]
+    },
+    {
+      "symbol": "gHoundoomPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gKingdraPokedexText",
+      "lines": [
+        "It sleeps deep on the ocean floor to\\n",
+        "build its energy. It is said to cause\\n",
+        "tornadoes as it wakes."
+      ]
+    },
+    {
+      "symbol": "gKingdraPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPhanpyPokedexText",
+      "lines": [
+        "As a sign of affection, it bumps with its\\n",
+        "snout. However, it is so strong, it may\\n",
+        "send you flying."
+      ]
+    },
+    {
+      "symbol": "gPhanpyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDonphanPokedexText",
+      "lines": [
+        "The longer and bigger its tusks, the\\n",
+        "higher its rank in its herd. The tusks take\\n",
+        "a long time to grow."
+      ]
+    },
+    {
+      "symbol": "gDonphanPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPorygon2PokedexText",
+      "lines": [
+        "Further research enhanced its abilities.\\n",
+        "Sometimes, it may exhibit motions that\\n",
+        "were not programmed."
+      ]
+    },
+    {
+      "symbol": "gPorygon2PokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gStantlerPokedexText",
+      "lines": [
+        "Those who stare at its antlers will\\n",
+        "gradually lose control of their senses\\n",
+        "and be unable to stand."
+      ]
+    },
+    {
+      "symbol": "gStantlerPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSmearglePokedexText",
+      "lines": [
+        "Once it becomes an adult, it has a\\n",
+        "tendency to let its comrades plant\\n",
+        "footprints on its back."
+      ]
+    },
+    {
+      "symbol": "gSmearglePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTyroguePokedexText",
+      "lines": [
+        "Even though it is small, it can't be\\n",
+        "ignored because it will slug any handy\\n",
+        "target without warning."
+      ]
+    },
+    {
+      "symbol": "gTyroguePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHitmontopPokedexText",
+      "lines": [
+        "It launches kicks while spinning. If it\\n",
+        "spins at high speed, it may bore its way\\n",
+        "into the ground."
+      ]
+    },
+    {
+      "symbol": "gHitmontopPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSmoochumPokedexText",
+      "lines": [
+        "It always rocks its head slowly backwards\\n",
+        "and forwards as if it is trying to kiss\\n",
+        "someone."
+      ]
+    },
+    {
+      "symbol": "gSmoochumPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gElekidPokedexText",
+      "lines": [
+        "Even in the most vicious storm, this\\n",
+        "POKéMON plays happily if thunder rumbles\\n",
+        "in the sky."
+      ]
+    },
+    {
+      "symbol": "gElekidPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMagbyPokedexText",
+      "lines": [
+        "It is found in volcanic craters. Its body\\n",
+        "heat exceeds 1,100 degrees Fahrenheit,\\n",
+        "so don't underestimate it."
+      ]
+    },
+    {
+      "symbol": "gMagbyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMiltankPokedexText",
+      "lines": [
+        "If it has just had a baby, the milk it\\n",
+        "produces contains much more nutrition than\\n",
+        "usual."
+      ]
+    },
+    {
+      "symbol": "gMiltankPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBlisseyPokedexText",
+      "lines": [
+        "It has a very compassionate nature. If it\\n",
+        "sees a sick POKéMON, it will nurse the\\n",
+        "sufferer back to health."
+      ]
+    },
+    {
+      "symbol": "gBlisseyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRaikouPokedexText",
+      "lines": [
+        "This POKéMON races across the\\n",
+        "land while barking a cry that sounds\\n",
+        "like crashing thunder."
+      ]
+    },
+    {
+      "symbol": "gRaikouPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gEnteiPokedexText",
+      "lines": [
+        "A POKéMON that races across the land.\\n",
+        "It is said that one is born every time a\\n",
+        "new volcano appears."
+      ]
+    },
+    {
+      "symbol": "gEnteiPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSuicunePokedexText",
+      "lines": [
+        "This POKéMON races across the land.\\n",
+        "It is said that north winds will somehow\\n",
+        "blow whenever it appears."
+      ]
+    },
+    {
+      "symbol": "gSuicunePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLarvitarPokedexText",
+      "lines": [
+        "It is born deep underground. It can't\\n",
+        "emerge until it has entirely consumed the\\n",
+        "soil around it."
+      ]
+    },
+    {
+      "symbol": "gLarvitarPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPupitarPokedexText",
+      "lines": [
+        "Even sealed in its shell, it can move\\n",
+        "freely. Hard and fast, it has outstanding\\n",
+        "destructive power."
+      ]
+    },
+    {
+      "symbol": "gPupitarPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTyranitarPokedexText",
+      "lines": [
+        "Its body can't be harmed by any sort of\\n",
+        "attack, so it is very eager to make\\n",
+        "challenges against enemies.",
+        "It has an impudent nature. Having great\\n",
+        "strength, it can even change surrounding\\n",
+        "landforms."
+      ]
+    },
+    {
+      "symbol": "gTyranitarPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLugiaPokedexText",
+      "lines": [
+        "It is said to be the guardian of the seas.\\n",
+        "It is rumored to have been seen on the\\n",
+        "night of a storm."
+      ]
+    },
+    {
+      "symbol": "gLugiaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHoOhPokedexText",
+      "lines": [
+        "A legend says that its body glows in\\n",
+        "seven colors. A rainbow is said to form\\n",
+        "behind it when it flies."
+      ]
+    },
+    {
+      "symbol": "gHoOhPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCelebiPokedexText",
+      "lines": [
+        "When CELEBI disappears deep in a forest,\\n",
+        "it is said to leave behind an egg it\\n",
+        "brought from the future."
+      ]
+    },
+    {
+      "symbol": "gCelebiPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTreeckoPokedexText",
+      "lines": [
+        "It quickly scales even vertical walls.\\n",
+        "It senses humidity with its tail to predict\\n",
+        "the next day's weather."
+      ]
+    },
+    {
+      "symbol": "gTreeckoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGrovylePokedexText",
+      "lines": [
+        "Its strongly developed thigh muscles\\n",
+        "give it astounding agility and jumping\\n",
+        "performance."
+      ]
+    },
+    {
+      "symbol": "gGrovylePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSceptilePokedexText",
+      "lines": [
+        "The leaves on its forelegs are as sharp\\n",
+        "as swords. It agilely leaps about the\\n",
+        "branches of trees to strike."
+      ]
+    },
+    {
+      "symbol": "gSceptilePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTorchicPokedexText",
+      "lines": [
+        "It has a flame sac inside its belly that\\n",
+        "perpetually burns. It feels warm if it is\\n",
+        "hugged."
+      ]
+    },
+    {
+      "symbol": "gTorchicPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCombuskenPokedexText",
+      "lines": [
+        "It boosts its concentration by emitting\\n",
+        "harsh cries. Its kicks have outstanding\\n",
+        "destructive power."
+      ]
+    },
+    {
+      "symbol": "gCombuskenPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBlazikenPokedexText",
+      "lines": [
+        "When facing a tough foe, it looses flames\\n",
+        "from its wrists. Its powerful legs let it\\n",
+        "jump clear over buildings."
+      ]
+    },
+    {
+      "symbol": "gBlazikenPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMudkipPokedexText",
+      "lines": [
+        "Its large tail fin propels it through\\n",
+        "water with powerful acceleration. It is\\n",
+        "strong in spite of its size."
+      ]
+    },
+    {
+      "symbol": "gMudkipPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMarshtompPokedexText",
+      "lines": [
+        "It is at its best when on muddy ground\\n",
+        "with poor footing. It quickly overwhelms\\n",
+        "foes struggling in mud."
+      ]
+    },
+    {
+      "symbol": "gMarshtompPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSwampertPokedexText",
+      "lines": [
+        "Its arms are rock-hard. With one swing,\\n",
+        "they can batter down its foe. It makes its\\n",
+        "nest on beautiful beaches."
+      ]
+    },
+    {
+      "symbol": "gSwampertPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPoochyenaPokedexText",
+      "lines": [
+        "It has a very tenacious nature. Its acute\\n",
+        "sense of smell lets it chase a chosen\\n",
+        "prey without ever losing track."
+      ]
+    },
+    {
+      "symbol": "gPoochyenaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMightyenaPokedexText",
+      "lines": [
+        "It will always obey the commands of a\\n",
+        "skilled TRAINER. Its behavior arises from\\n",
+        "its living in packs in ancient times."
+      ]
+    },
+    {
+      "symbol": "gMightyenaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gZigzagoonPokedexText",
+      "lines": [
+        "A POKéMON with abundant curiosity.\\n",
+        "It shows an interest in everything, so it\\n",
+        "always zigs and zags."
+      ]
+    },
+    {
+      "symbol": "gZigzagoonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLinoonePokedexText",
+      "lines": [
+        "When running in a straight line, it can top\\n",
+        "60 miles per hour. However, it has a\\n",
+        "tough time with curved roads."
+      ]
+    },
+    {
+      "symbol": "gLinoonePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWurmplePokedexText",
+      "lines": [
+        "It lives amidst tall grass and in forests.\\n",
+        "When attacked, it resists by pointing its\\n",
+        "venomous spikes at the foe."
+      ]
+    },
+    {
+      "symbol": "gWurmplePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSilcoonPokedexText",
+      "lines": [
+        "It conserves its energy by moving as\\n",
+        "little as possible. It awaits evolution\\n",
+        "while drinking only a little rainwater."
+      ]
+    },
+    {
+      "symbol": "gSilcoonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBeautiflyPokedexText",
+      "lines": [
+        "Despite its appearance, it has an\\n",
+        "aggressive nature. It attacks by jabbing\\n",
+        "with its long, thin mouth."
+      ]
+    },
+    {
+      "symbol": "gBeautiflyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCascoonPokedexText",
+      "lines": [
+        "Its body, which is made of soft silk,\\n",
+        "hardens over time. When cracks appear,\\n",
+        "evolution is near."
+      ]
+    },
+    {
+      "symbol": "gCascoonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDustoxPokedexText",
+      "lines": [
+        "It scatters horribly toxic dust when it\\n",
+        "senses danger. They tend to gather in the\\n",
+        "glow of streetlamps at night."
+      ]
+    },
+    {
+      "symbol": "gDustoxPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLotadPokedexText",
+      "lines": [
+        "It searches about for clean water. If it\\n",
+        "does not drink water for too long, the\\n",
+        "leaf on its head wilts."
+      ]
+    },
+    {
+      "symbol": "gLotadPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLombrePokedexText",
+      "lines": [
+        "It lives at the water's edge where it is\\n",
+        "sunny. It sleeps on a bed of water grass\\n",
+        "by day and becomes active at night."
+      ]
+    },
+    {
+      "symbol": "gLombrePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLudicoloPokedexText",
+      "lines": [
+        "The rhythm of bright, festive music\\n",
+        "activates LUDICOLO's cells, making it more\\n",
+        "powerful."
+      ]
+    },
+    {
+      "symbol": "gLudicoloPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSeedotPokedexText",
+      "lines": [
+        "If it remains still, it becomes impossible\\n",
+        "to distinguish from real nuts. It delights\\n",
+        "in surprising foraging PIDGEY."
+      ]
+    },
+    {
+      "symbol": "gSeedotPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNuzleafPokedexText",
+      "lines": [
+        "They live in holes bored in large trees.\\n",
+        "The sound of NUZLEAF's grass flute fills\\n",
+        "listeners with dread."
+      ]
+    },
+    {
+      "symbol": "gNuzleafPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gShiftryPokedexText",
+      "lines": [
+        "A POKéMON that was feared as a forest\\n",
+        "guardian. It can read the foe's mind and\\n",
+        "take preemptive action."
+      ]
+    },
+    {
+      "symbol": "gShiftryPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTaillowPokedexText",
+      "lines": [
+        "It dislikes cold seasons. They migrate to\\n",
+        "other lands in search of warmth, flying\\n",
+        "over 180 miles a day."
+      ]
+    },
+    {
+      "symbol": "gTaillowPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSwellowPokedexText",
+      "lines": [
+        "If its two tail feathers are standing at\\n",
+        "attention, it is proof of good health.\\n",
+        "It soars elegantly in the sky."
+      ]
+    },
+    {
+      "symbol": "gSwellowPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWingullPokedexText",
+      "lines": [
+        "It rides upon ocean winds as if it were\\n",
+        "a glider. In the winter, it hides food\\n",
+        "around its nest."
+      ]
+    },
+    {
+      "symbol": "gWingullPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPelipperPokedexText",
+      "lines": [
+        "It is a flying transporter that carries\\n",
+        "small POKéMON in its beak. It bobs on the\\n",
+        "waves to rest its wings."
+      ]
+    },
+    {
+      "symbol": "gPelipperPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRaltsPokedexText",
+      "lines": [
+        "It is highly attuned to the emotions of\\n",
+        "people and POKéMON. It hides if it senses\\n",
+        "hostility."
+      ]
+    },
+    {
+      "symbol": "gRaltsPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gKirliaPokedexText",
+      "lines": [
+        "The cheerful spirit of its TRAINER gives\\n",
+        "it energy for its psychokinetic power.\\n",
+        "It spins and dances when happy."
+      ]
+    },
+    {
+      "symbol": "gKirliaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGardevoirPokedexText",
+      "lines": [
+        "It has the power to predict the future.\\n",
+        "Its power peaks when it is protecting its\\n",
+        "TRAINER."
+      ]
+    },
+    {
+      "symbol": "gGardevoirPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSurskitPokedexText",
+      "lines": [
+        "They usually live on ponds, but after an\\n",
+        "evening shower, they may appear on\\n",
+        "puddles in towns."
+      ]
+    },
+    {
+      "symbol": "gSurskitPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMasquerainPokedexText",
+      "lines": [
+        "The antennae have distinctive patterns\\n",
+        "that look like eyes. When it rains, they\\n",
+        "grow heavy, making flight impossible."
+      ]
+    },
+    {
+      "symbol": "gMasquerainPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gShroomishPokedexText",
+      "lines": [
+        "It prefers damp places. By day it remains\\n",
+        "still in the forest shade. It releases\\n",
+        "toxic powder from its head."
+      ]
+    },
+    {
+      "symbol": "gShroomishPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBreloomPokedexText",
+      "lines": [
+        "The seeds on its tail are made of toxic\\n",
+        "spores. It knocks out foes with quick,\\n",
+        "virtually invisible punches."
+      ]
+    },
+    {
+      "symbol": "gBreloomPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSlakothPokedexText",
+      "lines": [
+        "It sleeps for 20 hours every day. Making\\n",
+        "drowsy those that see it is one of\\n",
+        "its abilities."
+      ]
+    },
+    {
+      "symbol": "gSlakothPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gVigorothPokedexText",
+      "lines": [
+        "It is always hungry because it won't stop\\n",
+        "rampaging. Even while it is eating, it\\n",
+        "can't keep still."
+      ]
+    },
+    {
+      "symbol": "gVigorothPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSlakingPokedexText",
+      "lines": [
+        "It is the world's most slothful POKéMON.\\n",
+        "However, it can exert horrifying power by\\n",
+        "releasing pent-up energy all at once."
+      ]
+    },
+    {
+      "symbol": "gSlakingPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNincadaPokedexText",
+      "lines": [
+        "Because it lived almost entirely\\n",
+        "underground, it is nearly blind.\\n",
+        "It uses its antennae instead."
+      ]
+    },
+    {
+      "symbol": "gNincadaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNinjaskPokedexText",
+      "lines": [
+        "This POKéMON is so quick, it is said to\\n",
+        "be able to avoid any attack. It loves to\\n",
+        "feed on tree sap."
+      ]
+    },
+    {
+      "symbol": "gNinjaskPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gShedinjaPokedexText",
+      "lines": [
+        "A most peculiar POKéMON that somehow\\n",
+        "appears in a POKé BALL when a NINCADA\\n",
+        "evolves."
+      ]
+    },
+    {
+      "symbol": "gShedinjaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWhismurPokedexText",
+      "lines": [
+        "It usually murmurs, but starts crying\\n",
+        "loudly if it senses danger. It stops when\\n",
+        "its ear covers are shut."
+      ]
+    },
+    {
+      "symbol": "gWhismurPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLoudredPokedexText",
+      "lines": [
+        "When it stamps its feet and bellows, it\\n",
+        "generates ultrasonic waves that can blow\\n",
+        "apart a house."
+      ]
+    },
+    {
+      "symbol": "gLoudredPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gExploudPokedexText",
+      "lines": [
+        "It emits a variety of sounds from the \\n",
+        "holes all over its body. Its loud cries\\n",
+        "can be heard from over six miles away."
+      ]
+    },
+    {
+      "symbol": "gExploudPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMakuhitaPokedexText",
+      "lines": [
+        "It grows stronger by enduring harsh\\n",
+        "training. It is a gutsy POKéMON that can\\n",
+        "withstand any attack."
+      ]
+    },
+    {
+      "symbol": "gMakuhitaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHariyamaPokedexText",
+      "lines": [
+        "It stomps on the ground to build power.\\n",
+        "It can send a 10-ton truck flying with a\\n",
+        "straight-arm punch."
+      ]
+    },
+    {
+      "symbol": "gHariyamaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAzurillPokedexText",
+      "lines": [
+        "It battles by flinging around its tail,\\n",
+        "which is bigger than its body. The\\n",
+        "tail is a flotation device in water."
+      ]
+    },
+    {
+      "symbol": "gAzurillPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNosepassPokedexText",
+      "lines": [
+        "Its magnetic nose consistently faces\\n",
+        "north. Travelers check NOSEPASS to get\\n",
+        "their bearings."
+      ]
+    },
+    {
+      "symbol": "gNosepassPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSkittyPokedexText",
+      "lines": [
+        "It is said to be difficult to earn its\\n",
+        "trust. However, it is extremely popular\\n",
+        "for its cute looks and behavior."
+      ]
+    },
+    {
+      "symbol": "gSkittyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDelcattyPokedexText",
+      "lines": [
+        "The favorite of trend-conscious\\n",
+        "female TRAINERS, they are used in\\n",
+        "competition for their style and fur."
+      ]
+    },
+    {
+      "symbol": "gDelcattyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSableyePokedexText",
+      "lines": [
+        "It feeds on gemstone crystals.\\n",
+        "In darkness, its eyes sparkle with the\\n",
+        "glitter of jewels."
+      ]
+    },
+    {
+      "symbol": "gSableyePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMawilePokedexText",
+      "lines": [
+        "It uses its docile-looking face to lull\\n",
+        "foes into complacency, then bites with its\\n",
+        "huge, relentless jaws."
+      ]
+    },
+    {
+      "symbol": "gMawilePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAronPokedexText",
+      "lines": [
+        "It eats iron to build its steel body.\\n",
+        "It is a pest that descends from mountains\\n",
+        "to eat bridges and train tracks."
+      ]
+    },
+    {
+      "symbol": "gAronPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLaironPokedexText",
+      "lines": [
+        "It habitually shows off its strength with\\n",
+        "the size of sparks it creates by ramming\\n",
+        "its steel body into boulders."
+      ]
+    },
+    {
+      "symbol": "gLaironPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAggronPokedexText",
+      "lines": [
+        "It claims a large mountain as its sole\\n",
+        "territory. It mercilessly thrashes those\\n",
+        "that violate its space."
+      ]
+    },
+    {
+      "symbol": "gAggronPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMedititePokedexText",
+      "lines": [
+        "It never skips its daily yoga training.\\n",
+        "It heightens its inner strength through\\n",
+        "meditation."
+      ]
+    },
+    {
+      "symbol": "gMedititePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMedichamPokedexText",
+      "lines": [
+        "It elegantly avoids attacks with dance-\\n",
+        "like steps, then launches a devastating\\n",
+        "blow in the same motion."
+      ]
+    },
+    {
+      "symbol": "gMedichamPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gElectrikePokedexText",
+      "lines": [
+        "It stores static electricity in its fur\\n",
+        "for discharging. It gives off sparks if a\\n",
+        "storm approaches."
+      ]
+    },
+    {
+      "symbol": "gElectrikePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gManectricPokedexText",
+      "lines": [
+        "It rarely appears before people.\\n",
+        "It is said to nest where lightning has\\n",
+        "fallen."
+      ]
+    },
+    {
+      "symbol": "gManectricPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gPluslePokedexText",
+      "lines": [
+        "It cheers on partners while scattering\\n",
+        "sparks from its body. It climbs telephone\\n",
+        "poles to absorb electricity."
+      ]
+    },
+    {
+      "symbol": "gPluslePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMinunPokedexText",
+      "lines": [
+        "Its dislike of water makes it take shelter\\n",
+        "under the eaves of houses in rain. It uses\\n",
+        "pom-poms made of sparks for cheering."
+      ]
+    },
+    {
+      "symbol": "gMinunPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gVolbeatPokedexText",
+      "lines": [
+        "It lives around clean ponds. At night,\\n",
+        "its rear lights up. It converses with\\n",
+        "others by flashing its light."
+      ]
+    },
+    {
+      "symbol": "gVolbeatPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gIllumisePokedexText",
+      "lines": [
+        "It guides VOLBEAT to draw signs in night\\n",
+        "skies. There are scientists that study the\\n",
+        "patterns it creates."
+      ]
+    },
+    {
+      "symbol": "gIllumisePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRoseliaPokedexText",
+      "lines": [
+        "Its flowers give off a relaxing fragrance.\\n",
+        "The stronger its aroma, the healthier\\n",
+        "the ROSELIA is."
+      ]
+    },
+    {
+      "symbol": "gRoseliaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGulpinPokedexText",
+      "lines": [
+        "There is nothing its stomach can't digest.\\n",
+        "While it is digesting, vile, overpowering\\n",
+        "gases are expelled."
+      ]
+    },
+    {
+      "symbol": "gGulpinPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSwalotPokedexText",
+      "lines": [
+        "It can swallow a tire whole in one gulp.\\n",
+        "It secretes a horribly toxic fluid from\\n",
+        "the pores on its body."
+      ]
+    },
+    {
+      "symbol": "gSwalotPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCarvanhaPokedexText",
+      "lines": [
+        "It lives in massive rivers that course\\n",
+        "through jungles. It swarms prey that\\n",
+        "enter its territory."
+      ]
+    },
+    {
+      "symbol": "gCarvanhaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSharpedoPokedexText",
+      "lines": [
+        "The ruffian of the seas, it has fangs that\\n",
+        "crunch through iron. It swims by jetting\\n",
+        "water from its rear."
+      ]
+    },
+    {
+      "symbol": "gSharpedoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWailmerPokedexText",
+      "lines": [
+        "When it sucks in a large volume of\\n",
+        "seawater, it becomes like a big, bouncy\\n",
+        "ball. It eats a ton of food daily."
+      ]
+    },
+    {
+      "symbol": "gWailmerPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWailordPokedexText",
+      "lines": [
+        "It is among the largest of all POKéMON.\\n",
+        "It herds prey in a pack then swallows the\\n",
+        "massed prey in one gulp."
+      ]
+    },
+    {
+      "symbol": "gWailordPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gNumelPokedexText",
+      "lines": [
+        "Magma of almost 2,200 degrees Fahrenheit\\n",
+        "courses through its body. When it grows\\n",
+        "cold, the magma hardens and slows it."
+      ]
+    },
+    {
+      "symbol": "gNumelPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCameruptPokedexText",
+      "lines": [
+        "If angered, the humps on its back erupt\\n",
+        "in a shower of molten lava. It lives in\\n",
+        "the craters of volcanoes."
+      ]
+    },
+    {
+      "symbol": "gCameruptPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTorkoalPokedexText",
+      "lines": [
+        "It burns coal inside its shell. If it is\\n",
+        "attacked, it belches thick, black smoke\\n",
+        "and flees."
+      ]
+    },
+    {
+      "symbol": "gTorkoalPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSpoinkPokedexText",
+      "lines": [
+        "It apparently dies if it stops bouncing\\n",
+        "about. It carries a pearl from CLAMPERL\\n",
+        "on its head."
+      ]
+    },
+    {
+      "symbol": "gSpoinkPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGrumpigPokedexText",
+      "lines": [
+        "It can gain control over foes by doing\\n",
+        "odd dance steps. The black pearls on its\\n",
+        "forehead are precious gems."
+      ]
+    },
+    {
+      "symbol": "gGrumpigPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSpindaPokedexText",
+      "lines": [
+        "No two SPINDA are said to have identical\\n",
+        "patterns. It confuses foes with its\\n",
+        "stumbling motions."
+      ]
+    },
+    {
+      "symbol": "gSpindaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTrapinchPokedexText",
+      "lines": [
+        "It lives in arid deserts. It makes a\\n",
+        "sloping pit trap in sand where it\\n",
+        "patiently awaits prey."
+      ]
+    },
+    {
+      "symbol": "gTrapinchPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gVibravaPokedexText",
+      "lines": [
+        "It generates ultrasonic waves by violently\\n",
+        "flapping its wings. After making its prey\\n",
+        "faint, it melts the prey with acid."
+      ]
+    },
+    {
+      "symbol": "gVibravaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gFlygonPokedexText",
+      "lines": [
+        "It hides itself by kicking up desert sand\\n",
+        "with its wings. Red covers shield its eyes\\n",
+        "from sand."
+      ]
+    },
+    {
+      "symbol": "gFlygonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCacneaPokedexText",
+      "lines": [
+        "It prefers harsh environments such as\\n",
+        "deserts. It can survive for 30 days on\\n",
+        "water stored in its body."
+      ]
+    },
+    {
+      "symbol": "gCacneaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCacturnePokedexText",
+      "lines": [
+        "It lives in deserts. It becomes active at\\n",
+        "night when it hunts for prey exhausted\\n",
+        "from the desert's heat."
+      ]
+    },
+    {
+      "symbol": "gCacturnePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSwabluPokedexText",
+      "lines": [
+        "It constantly grooms its cotton-like\\n",
+        "wings. It takes a shower to clean\\n",
+        "itself if it becomes dirty."
+      ]
+    },
+    {
+      "symbol": "gSwabluPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAltariaPokedexText",
+      "lines": [
+        "If you hear a beautiful melody trilling\\n",
+        "deep among mountains far from people,\\n",
+        "it is ALTARIA's humming."
+      ]
+    },
+    {
+      "symbol": "gAltariaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gZangoosePokedexText",
+      "lines": [
+        "If it comes across a SEVIPER, its fur\\n",
+        "bristles and it assumes its battle pose.\\n",
+        "Its sharp claws are its best weapon."
+      ]
+    },
+    {
+      "symbol": "gZangoosePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSeviperPokedexText",
+      "lines": [
+        "It sharpens its swordlike tail on hard\\n",
+        "rocks. It hides in tall grass and strikes\\n",
+        "unwary prey with venomous fangs."
+      ]
+    },
+    {
+      "symbol": "gSeviperPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLunatonePokedexText",
+      "lines": [
+        "Its health ebbs and flows with the lunar\\n",
+        "cycle. It brims with power when exposed\\n",
+        "to the light of the full moon."
+      ]
+    },
+    {
+      "symbol": "gLunatonePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSolrockPokedexText",
+      "lines": [
+        "It absorbs solar energy during the day.\\n",
+        "Always expressionless, it can sense what\\n",
+        "its foe is thinking."
+      ]
+    },
+    {
+      "symbol": "gSolrockPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBarboachPokedexText",
+      "lines": [
+        "It probes muddy riverbeds with its two\\n",
+        "long whiskers. A slimy film protects its\\n",
+        "body."
+      ]
+    },
+    {
+      "symbol": "gBarboachPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWhiscashPokedexText",
+      "lines": [
+        "It makes its nest at the bottom of \\n",
+        "swamps. It will eat anything - if it is\\n",
+        "alive, WHISCASH will eat it."
+      ]
+    },
+    {
+      "symbol": "gWhiscashPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCorphishPokedexText",
+      "lines": [
+        "It came from overseas. It is a very hardy\\n",
+        "creature that will quickly proliferate,\\n",
+        "even in polluted streams."
+      ]
+    },
+    {
+      "symbol": "gCorphishPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCrawdauntPokedexText",
+      "lines": [
+        "A rough customer that wildly flails its\\n",
+        "giant claws. It is said to be extremely\\n",
+        "hard to raise."
+      ]
+    },
+    {
+      "symbol": "gCrawdauntPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBaltoyPokedexText",
+      "lines": [
+        "It was discovered in ancient ruins.\\n",
+        "While moving, it constantly spins. It\\n",
+        "stands on one foot even when asleep."
+      ]
+    },
+    {
+      "symbol": "gBaltoyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gClaydolPokedexText",
+      "lines": [
+        "It appears to have been born from clay\\n",
+        "dolls made by ancient people. It uses\\n",
+        "telekinesis to float and move."
+      ]
+    },
+    {
+      "symbol": "gClaydolPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLileepPokedexText",
+      "lines": [
+        "It became extinct roughly 100 million\\n",
+        "years ago. It was regenerated from a\\n",
+        "fossil using advanced techniques."
+      ]
+    },
+    {
+      "symbol": "gLileepPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCradilyPokedexText",
+      "lines": [
+        "It ensnares prey with its eight tentacles.\\n",
+        "It then melts the prey with a strong acid\\n",
+        "before feeding."
+      ]
+    },
+    {
+      "symbol": "gCradilyPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAnorithPokedexText",
+      "lines": [
+        "It is a kind of POKéMON progenitor.\\n",
+        "It uses its extending claws to catch prey\\n",
+        "hiding among rocks on the seafloor."
+      ]
+    },
+    {
+      "symbol": "gAnorithPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gArmaldoPokedexText",
+      "lines": [
+        "Protected by a hard shell, its body is\\n",
+        "very sturdy. It skewers prey with its\\n",
+        "claws to feed."
+      ]
+    },
+    {
+      "symbol": "gArmaldoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gFeebasPokedexText",
+      "lines": [
+        "Ridiculed for its shabby appearance,\\n",
+        "it is ignored by researchers. It lives in\\n",
+        "ponds choked with weeds."
+      ]
+    },
+    {
+      "symbol": "gFeebasPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMiloticPokedexText",
+      "lines": [
+        "MILOTIC is breathtakingly beautiful.\\n",
+        "Those that see it are said to forget their\\n",
+        "combative spirits."
+      ]
+    },
+    {
+      "symbol": "gMiloticPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gCastformPokedexText",
+      "lines": [
+        "It has the ability to change its form into\\n",
+        "the sun, the rain, or a snow cloud, \\n",
+        "depending on the weather."
+      ]
+    },
+    {
+      "symbol": "gCastformPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gKecleonPokedexText",
+      "lines": [
+        "It changes body color to blend in with\\n",
+        "its surroundings. It also changes color if\\n",
+        "it is happy or sad."
+      ]
+    },
+    {
+      "symbol": "gKecleonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gShuppetPokedexText",
+      "lines": [
+        "It loves to feed on feelings like envy and\\n",
+        "malice. Its upright horn catches the\\n",
+        "emotions of people."
+      ]
+    },
+    {
+      "symbol": "gShuppetPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBanettePokedexText",
+      "lines": [
+        "Strong feelings of hatred turned a puppet\\n",
+        "into a POKéMON. If it opens its mouth,\\n",
+        "its cursed energy escapes."
+      ]
+    },
+    {
+      "symbol": "gBanettePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDuskullPokedexText",
+      "lines": [
+        "Making itself invisible, it silently sneaks\\n",
+        "up to prey. It has the ability to slip\\n",
+        "through thick walls."
+      ]
+    },
+    {
+      "symbol": "gDuskullPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDusclopsPokedexText",
+      "lines": [
+        "Its body is entirely hollow. When it opens\\n",
+        "its mouth, it sucks everything in as if it\\n",
+        "were a black hole."
+      ]
+    },
+    {
+      "symbol": "gDusclopsPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gTropiusPokedexText",
+      "lines": [
+        "It lives in tropical jungles. The bunch of\\n",
+        "fruit around its neck is delicious.\\n",
+        "The fruit grows twice a year."
+      ]
+    },
+    {
+      "symbol": "gTropiusPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gChimechoPokedexText",
+      "lines": [
+        "It travels by riding on winds. It cleverly\\n",
+        "uses its long tail to pluck nuts and\\n",
+        "berries, which it loves to eat."
+      ]
+    },
+    {
+      "symbol": "gChimechoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gAbsolPokedexText",
+      "lines": [
+        "It appears when it senses an impending\\n",
+        "natural disaster. As a result, it was\\n",
+        "mistaken as a doom-bringer."
+      ]
+    },
+    {
+      "symbol": "gAbsolPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWynautPokedexText",
+      "lines": [
+        "It tends to move in a pack with others.\\n",
+        "They cluster in a tight group to sleep in\\n",
+        "a cave."
+      ]
+    },
+    {
+      "symbol": "gWynautPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSnoruntPokedexText",
+      "lines": [
+        "It is said that a home visited by a\\n",
+        "SNORUNT will prosper. It can withstand\\n",
+        "cold of minus 150 degrees Fahrenheit."
+      ]
+    },
+    {
+      "symbol": "gSnoruntPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGlaliePokedexText",
+      "lines": [
+        "It has a body of ice that won't melt,\\n",
+        "even with fire. It can instantly freeze\\n",
+        "moisture in the atmosphere."
+      ]
+    },
+    {
+      "symbol": "gGlaliePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSphealPokedexText",
+      "lines": [
+        "Its body is covered in fluffy fur. The\\n",
+        "fur keeps it from feeling cold while\\n",
+        "it is rolling on ice."
+      ]
+    },
+    {
+      "symbol": "gSphealPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSealeoPokedexText",
+      "lines": [
+        "It touches new things with its nose to\\n",
+        "test for smell and feel. It plays by\\n",
+        "spinning SPHEAL on its nose."
+      ]
+    },
+    {
+      "symbol": "gSealeoPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gWalreinPokedexText",
+      "lines": [
+        "It swims through icy seas while shattering\\n",
+        "ice floes with its large tusks. It is\\n",
+        "protected by its thick blubber."
+      ]
+    },
+    {
+      "symbol": "gWalreinPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gClamperlPokedexText",
+      "lines": [
+        "It is protected by a sturdy shell.\\n",
+        "Once in a lifetime, it makes a magnificent\\n",
+        "pearl."
+      ]
+    },
+    {
+      "symbol": "gClamperlPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gHuntailPokedexText",
+      "lines": [
+        "It lives deep in the sea where no light\\n",
+        "ever filters down. It lights up its small\\n",
+        "fishlike tail to attract prey."
+      ]
+    },
+    {
+      "symbol": "gHuntailPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGorebyssPokedexText",
+      "lines": [
+        "Its swimming form is exquisitely elegant.\\n",
+        "With its thin mouth, it feeds on seaweed\\n",
+        "that grows between rocks."
+      ]
+    },
+    {
+      "symbol": "gGorebyssPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRelicanthPokedexText",
+      "lines": [
+        "It has remained unchanged for 100\\n",
+        "million years. It was discovered\\n",
+        "during a deep-sea exploration."
+      ]
+    },
+    {
+      "symbol": "gRelicanthPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLuvdiscPokedexText",
+      "lines": [
+        "During the spawning season, countless\\n",
+        "LUVDISC congregate at coral reefs,\\n",
+        "turning the waters pink."
+      ]
+    },
+    {
+      "symbol": "gLuvdiscPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBagonPokedexText",
+      "lines": [
+        "Its steel-hard head can shatter boulders.\\n",
+        "It longingly hopes for wings to grow so it\\n",
+        "can fly."
+      ]
+    },
+    {
+      "symbol": "gBagonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gShelgonPokedexText",
+      "lines": [
+        "Its armored body makes all attacks bounce\\n",
+        "off. The armor is too tough, however,\\n",
+        "making it heavy and somewhat sluggish."
+      ]
+    },
+    {
+      "symbol": "gShelgonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gSalamencePokedexText",
+      "lines": [
+        "It becomes uncontrollable if it is\\n",
+        "enraged. It destroys everything with\\n",
+        "shredding claws and fire."
+      ]
+    },
+    {
+      "symbol": "gSalamencePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gBeldumPokedexText",
+      "lines": [
+        "It uses magnetic waves to converse with\\n",
+        "its kind. All the cells in its body are\\n",
+        "magnetic."
+      ]
+    },
+    {
+      "symbol": "gBeldumPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMetangPokedexText",
+      "lines": [
+        "It floats midair using magnetism. Its body\\n",
+        "is so tough, even a crash with a jet\\n",
+        "plane won't leave a scratch."
+      ]
+    },
+    {
+      "symbol": "gMetangPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gMetagrossPokedexText",
+      "lines": [
+        "It is formed by two METANG fusing.\\n",
+        "Its four brains are said to be superior\\n",
+        "to a supercomputer."
+      ]
+    },
+    {
+      "symbol": "gMetagrossPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRegirockPokedexText",
+      "lines": [
+        "It is entirely composed of rocks with no\\n",
+        "sign of a brain or heart. It is a mystery\\n",
+        "even to modern scientists."
+      ]
+    },
+    {
+      "symbol": "gRegirockPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRegicePokedexText",
+      "lines": [
+        "Research revealed that its body is made\\n",
+        "of the same kind of ice that is found at\\n",
+        "the South Pole."
+      ]
+    },
+    {
+      "symbol": "gRegicePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRegisteelPokedexText",
+      "lines": [
+        "It is sturdier than any kind of metal.\\n",
+        "It hardened due to pressure underground\\n",
+        "over tens of thousands of years."
+      ]
+    },
+    {
+      "symbol": "gRegisteelPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLatiasPokedexText",
+      "lines": [
+        "It can telepathically communicate with\\n",
+        "people. It changes its appearance using\\n",
+        "its down that refracts light."
+      ]
+    },
+    {
+      "symbol": "gLatiasPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gLatiosPokedexText",
+      "lines": [
+        "It has a docile temperament and dislikes\\n",
+        "fighting. Tucking in its forelegs, it can\\n",
+        "fly faster than a jet plane."
+      ]
+    },
+    {
+      "symbol": "gLatiosPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gKyogrePokedexText",
+      "lines": [
+        "This POKéMON is said to have\\n",
+        "expanded the sea by bringing heavy rains.\\n",
+        "It has the power to control water."
+      ]
+    },
+    {
+      "symbol": "gKyogrePokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gGroudonPokedexText",
+      "lines": [
+        "This legendary POKéMON is said to\\n",
+        "represent the land. It went to sleep after\\n",
+        "dueling KYOGRE."
+      ]
+    },
+    {
+      "symbol": "gGroudonPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gRayquazaPokedexText",
+      "lines": [
+        "It has lived for hundreds of millions of\\n",
+        "years in the ozone layer. Its flying form\\n",
+        "looks like a meteor."
+      ]
+    },
+    {
+      "symbol": "gRayquazaPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gJirachiPokedexText",
+      "lines": [
+        "It is said to make any wish come true.\\n",
+        "It is awake for only seven days out of\\n",
+        "a thousand years."
+      ]
+    },
+    {
+      "symbol": "gJirachiPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    },
+    {
+      "symbol": "gDeoxysPokedexText",
+      "lines": [
+        "This DEOXYS has transformed into its\\n",
+        "aggressive guise. It can fool enemies by\\n",
+        "altering its appearance."
+      ]
+    },
+    {
+      "symbol": "gDeoxysPokedexTextUnused",
+      "lines": [
+        ""
+      ]
+    }
+  ]
+}

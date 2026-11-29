@@ -1,0 +1,394 @@
+{
+  "abilities": [
+    {
+      "id": 0,
+      "const_name": "ABILITY_NONE",
+      "name": "None"
+    },
+    {
+      "id": 1,
+      "const_name": "ABILITY_STENCH",
+      "name": "Stench"
+    },
+    {
+      "id": 2,
+      "const_name": "ABILITY_DRIZZLE",
+      "name": "Drizzle"
+    },
+    {
+      "id": 3,
+      "const_name": "ABILITY_SPEED_BOOST",
+      "name": "Speed Boost"
+    },
+    {
+      "id": 4,
+      "const_name": "ABILITY_BATTLE_ARMOR",
+      "name": "Battle Armor"
+    },
+    {
+      "id": 5,
+      "const_name": "ABILITY_STURDY",
+      "name": "Sturdy"
+    },
+    {
+      "id": 6,
+      "const_name": "ABILITY_DAMP",
+      "name": "Damp"
+    },
+    {
+      "id": 7,
+      "const_name": "ABILITY_LIMBER",
+      "name": "Limber"
+    },
+    {
+      "id": 8,
+      "const_name": "ABILITY_SAND_VEIL",
+      "name": "Sand Veil"
+    },
+    {
+      "id": 9,
+      "const_name": "ABILITY_STATIC",
+      "name": "Static"
+    },
+    {
+      "id": 10,
+      "const_name": "ABILITY_VOLT_ABSORB",
+      "name": "Volt Absorb"
+    },
+    {
+      "id": 11,
+      "const_name": "ABILITY_WATER_ABSORB",
+      "name": "Water Absorb"
+    },
+    {
+      "id": 12,
+      "const_name": "ABILITY_OBLIVIOUS",
+      "name": "Oblivious"
+    },
+    {
+      "id": 13,
+      "const_name": "ABILITY_CLOUD_NINE",
+      "name": "Cloud Nine"
+    },
+    {
+      "id": 14,
+      "const_name": "ABILITY_COMPOUND_EYES",
+      "name": "Compound Eyes"
+    },
+    {
+      "id": 15,
+      "const_name": "ABILITY_INSOMNIA",
+      "name": "Insomnia"
+    },
+    {
+      "id": 16,
+      "const_name": "ABILITY_COLOR_CHANGE",
+      "name": "Color Change"
+    },
+    {
+      "id": 17,
+      "const_name": "ABILITY_IMMUNITY",
+      "name": "Immunity"
+    },
+    {
+      "id": 18,
+      "const_name": "ABILITY_FLASH_FIRE",
+      "name": "Flash Fire"
+    },
+    {
+      "id": 19,
+      "const_name": "ABILITY_SHIELD_DUST",
+      "name": "Shield Dust"
+    },
+    {
+      "id": 20,
+      "const_name": "ABILITY_OWN_TEMPO",
+      "name": "Own Tempo"
+    },
+    {
+      "id": 21,
+      "const_name": "ABILITY_SUCTION_CUPS",
+      "name": "Suction Cups"
+    },
+    {
+      "id": 22,
+      "const_name": "ABILITY_INTIMIDATE",
+      "name": "Intimidate"
+    },
+    {
+      "id": 23,
+      "const_name": "ABILITY_SHADOW_TAG",
+      "name": "Shadow Tag"
+    },
+    {
+      "id": 24,
+      "const_name": "ABILITY_ROUGH_SKIN",
+      "name": "Rough Skin"
+    },
+    {
+      "id": 25,
+      "const_name": "ABILITY_WONDER_GUARD",
+      "name": "Wonder Guard"
+    },
+    {
+      "id": 26,
+      "const_name": "ABILITY_LEVITATE",
+      "name": "Levitate"
+    },
+    {
+      "id": 27,
+      "const_name": "ABILITY_EFFECT_SPORE",
+      "name": "Effect Spore"
+    },
+    {
+      "id": 28,
+      "const_name": "ABILITY_SYNCHRONIZE",
+      "name": "Synchronize"
+    },
+    {
+      "id": 29,
+      "const_name": "ABILITY_CLEAR_BODY",
+      "name": "Clear Body"
+    },
+    {
+      "id": 30,
+      "const_name": "ABILITY_NATURAL_CURE",
+      "name": "Natural Cure"
+    },
+    {
+      "id": 31,
+      "const_name": "ABILITY_LIGHTNING_ROD",
+      "name": "Lightning Rod"
+    },
+    {
+      "id": 32,
+      "const_name": "ABILITY_SERENE_GRACE",
+      "name": "Serene Grace"
+    },
+    {
+      "id": 33,
+      "const_name": "ABILITY_SWIFT_SWIM",
+      "name": "Swift Swim"
+    },
+    {
+      "id": 34,
+      "const_name": "ABILITY_CHLOROPHYLL",
+      "name": "Chlorophyll"
+    },
+    {
+      "id": 35,
+      "const_name": "ABILITY_ILLUMINATE",
+      "name": "Illuminate"
+    },
+    {
+      "id": 36,
+      "const_name": "ABILITY_TRACE",
+      "name": "Trace"
+    },
+    {
+      "id": 37,
+      "const_name": "ABILITY_HUGE_POWER",
+      "name": "Huge Power"
+    },
+    {
+      "id": 38,
+      "const_name": "ABILITY_POISON_POINT",
+      "name": "Poison Point"
+    },
+    {
+      "id": 39,
+      "const_name": "ABILITY_INNER_FOCUS",
+      "name": "Inner Focus"
+    },
+    {
+      "id": 40,
+      "const_name": "ABILITY_MAGMA_ARMOR",
+      "name": "Magma Armor"
+    },
+    {
+      "id": 41,
+      "const_name": "ABILITY_WATER_VEIL",
+      "name": "Water Veil"
+    },
+    {
+      "id": 42,
+      "const_name": "ABILITY_MAGNET_PULL",
+      "name": "Magnet Pull"
+    },
+    {
+      "id": 43,
+      "const_name": "ABILITY_SOUNDPROOF",
+      "name": "Soundproof"
+    },
+    {
+      "id": 44,
+      "const_name": "ABILITY_RAIN_DISH",
+      "name": "Rain Dish"
+    },
+    {
+      "id": 45,
+      "const_name": "ABILITY_SAND_STREAM",
+      "name": "Sand Stream"
+    },
+    {
+      "id": 46,
+      "const_name": "ABILITY_PRESSURE",
+      "name": "Pressure"
+    },
+    {
+      "id": 47,
+      "const_name": "ABILITY_THICK_FAT",
+      "name": "Thick Fat"
+    },
+    {
+      "id": 48,
+      "const_name": "ABILITY_EARLY_BIRD",
+      "name": "Early Bird"
+    },
+    {
+      "id": 49,
+      "const_name": "ABILITY_FLAME_BODY",
+      "name": "Flame Body"
+    },
+    {
+      "id": 50,
+      "const_name": "ABILITY_RUN_AWAY",
+      "name": "Run Away"
+    },
+    {
+      "id": 51,
+      "const_name": "ABILITY_KEEN_EYE",
+      "name": "Keen Eye"
+    },
+    {
+      "id": 52,
+      "const_name": "ABILITY_HYPER_CUTTER",
+      "name": "Hyper Cutter"
+    },
+    {
+      "id": 53,
+      "const_name": "ABILITY_PICKUP",
+      "name": "Pickup"
+    },
+    {
+      "id": 54,
+      "const_name": "ABILITY_TRUANT",
+      "name": "Truant"
+    },
+    {
+      "id": 55,
+      "const_name": "ABILITY_HUSTLE",
+      "name": "Hustle"
+    },
+    {
+      "id": 56,
+      "const_name": "ABILITY_CUTE_CHARM",
+      "name": "Cute Charm"
+    },
+    {
+      "id": 57,
+      "const_name": "ABILITY_PLUS",
+      "name": "Plus"
+    },
+    {
+      "id": 58,
+      "const_name": "ABILITY_MINUS",
+      "name": "Minus"
+    },
+    {
+      "id": 59,
+      "const_name": "ABILITY_FORECAST",
+      "name": "Forecast"
+    },
+    {
+      "id": 60,
+      "const_name": "ABILITY_STICKY_HOLD",
+      "name": "Sticky Hold"
+    },
+    {
+      "id": 61,
+      "const_name": "ABILITY_SHED_SKIN",
+      "name": "Shed Skin"
+    },
+    {
+      "id": 62,
+      "const_name": "ABILITY_GUTS",
+      "name": "Guts"
+    },
+    {
+      "id": 63,
+      "const_name": "ABILITY_MARVEL_SCALE",
+      "name": "Marvel Scale"
+    },
+    {
+      "id": 64,
+      "const_name": "ABILITY_LIQUID_OOZE",
+      "name": "Liquid Ooze"
+    },
+    {
+      "id": 65,
+      "const_name": "ABILITY_OVERGROW",
+      "name": "Overgrow"
+    },
+    {
+      "id": 66,
+      "const_name": "ABILITY_BLAZE",
+      "name": "Blaze"
+    },
+    {
+      "id": 67,
+      "const_name": "ABILITY_TORRENT",
+      "name": "Torrent"
+    },
+    {
+      "id": 68,
+      "const_name": "ABILITY_SWARM",
+      "name": "Swarm"
+    },
+    {
+      "id": 69,
+      "const_name": "ABILITY_ROCK_HEAD",
+      "name": "Rock Head"
+    },
+    {
+      "id": 70,
+      "const_name": "ABILITY_DROUGHT",
+      "name": "Drought"
+    },
+    {
+      "id": 71,
+      "const_name": "ABILITY_ARENA_TRAP",
+      "name": "Arena Trap"
+    },
+    {
+      "id": 72,
+      "const_name": "ABILITY_VITAL_SPIRIT",
+      "name": "Vital Spirit"
+    },
+    {
+      "id": 73,
+      "const_name": "ABILITY_WHITE_SMOKE",
+      "name": "White Smoke"
+    },
+    {
+      "id": 74,
+      "const_name": "ABILITY_PURE_POWER",
+      "name": "Pure Power"
+    },
+    {
+      "id": 75,
+      "const_name": "ABILITY_SHELL_ARMOR",
+      "name": "Shell Armor"
+    },
+    {
+      "id": 76,
+      "const_name": "ABILITY_CACOPHONY",
+      "name": "Cacophony"
+    },
+    {
+      "id": 77,
+      "const_name": "ABILITY_AIR_LOCK",
+      "name": "Air Lock"
+    }
+  ]
+}
